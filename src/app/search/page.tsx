@@ -10,6 +10,8 @@ export function generateMetadata(): Metadata {
     title: 'Search interview questions',
     description: `Search ${t.questions.toLocaleString()} interview questions across ${t.companies} companies and every round — DSA, system design, machine coding, behavioral and more.`,
     alternates: { canonical: '/search' },
+    // A search box: results pages for every query would be thin duplicates of the company and round pages.
+    robots: { index: false, follow: true },
   };
 }
 

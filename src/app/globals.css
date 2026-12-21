@@ -324,6 +324,9 @@
   }
 
   /* Dark theme — brand hues, lifted where the raw brand colour goes muddy. */
+  .practice-uiround {
+    --pc: #c4a1ff; /* UIRound purple, lifted for a dark canvas */
+  }
   .practice-leetcode {
     --pc: #ffa116; /* LeetCode brand orange */
   }
@@ -335,6 +338,9 @@
   }
 
   /* Light theme — darkened so the text actually passes on white. */
+  :root[data-theme="light"] .practice-uiround {
+    --pc: #7a35c9;
+  }
   :root[data-theme="light"] .practice-leetcode {
     --pc: #a35c00;
   }

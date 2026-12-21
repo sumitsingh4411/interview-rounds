@@ -65,12 +65,11 @@ export const metadata: Metadata = {
       ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION }
       : {},
   },
+  // Only the preview limits: indexing is the default, and saying "index, follow" here would sit beside the
+  // "noindex" Next adds to 404 pages, giving them two conflicting robots tags. Pages that must stay out of search
+  // (search, progress) set their own robots.
   robots: {
-    index: true,
-    follow: true,
     googleBot: {
-      index: true,
-      follow: true,
       'max-image-preview': 'large',
       'max-snippet': -1,
       'max-video-preview': -1,

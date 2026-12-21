@@ -3,12 +3,21 @@ import Link from 'next/link';
 import { Container } from '@/components/ui/Container';
 import { QuestionsExplorer } from '@/components/QuestionsExplorer';
 import { getTotals } from '@/content/loader';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { QUESTIONS_PAGE, type QuestionEntry } from '@/lib/question-index';
+
+/** The first page of public/search-index.json and its size, read when the page is built (see QuestionsExplorer). */
+function firstPage(): { entries: QuestionEntry[]; total: number } {
+  const all = JSON.parse(readFileSync(join(process.cwd(), 'public', 'search-index.json'), 'utf8')) as QuestionEntry[];
+  return { entries: all.slice(0, QUESTIONS_PAGE), total: all.length };
+}
 
 export function generateMetadata(): Metadata {
   const t = getTotals();
   return {
     title: 'All interview questions',
-    description: `All ${t.questions.toLocaleString()} interview questions from ${t.companies} top tech companies in one filterable list — filter by round, role, level and difficulty, practice on LeetCode, and tick off what you have solved. Free, no signup.`,
+    description: `All ${t.questions.toLocaleString()} interview questions from ${t.companies} tech companies in one list. Filter by round, role, level and difficulty, and practise on LeetCode.`,
     alternates: { canonical: '/questions' },
   };
 }
@@ -33,7 +42,7 @@ export default function QuestionsPage() {
       </p>
 
       <div className="mt-8">
-        <QuestionsExplorer />
+        <QuestionsExplorer initial={firstPage()} />
       </div>
     </Container>
   );

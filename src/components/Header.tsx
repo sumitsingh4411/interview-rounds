@@ -2,6 +2,7 @@ import { Container } from './ui/Container';
 import { Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
 import { NavLinks } from './NavLinks';
+import { CoffeeIconButton } from './CoffeeButton';
 import { SITE, uiRoundUrl } from '@/lib/site';
 
 export function Header() {
@@ -14,7 +15,7 @@ export function Header() {
           <NavLinks />
         </div>
 
-        {/* Right: UIRound + repo + theme */}
+        {/* Right: UIRound + coffee + repo + theme */}
         <div className="flex items-center gap-2">
           <a
             href={uiRoundUrl('header')}
@@ -25,6 +26,7 @@ export function Header() {
             Frontend prep
             <span aria-hidden>↗</span>
           </a>
+          <CoffeeIconButton />
           <a
             href={SITE.repo}
             target="_blank"

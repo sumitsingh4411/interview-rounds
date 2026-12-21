@@ -15,6 +15,9 @@ Real interview questions from **466 top tech companies** — mapped to the exact
 [![No database](https://img.shields.io/badge/database-none-success)](docs/DEVELOPMENT.md)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-blue.svg)](LICENSE)
 
+<!-- Coffee: opens the Razorpay page in the visitor's currency (src/app/coffee/route.ts, src/lib/coffee.ts). -->
+<a href="https://interview-rounds.nextjoblist.com/coffee"><img src=".github/coffee-button.svg" alt="Buy me a coffee" height="52"></a>
+
 **[🌐 Live site](https://interview-rounds.nextjoblist.com) • [❓ All questions](https://interview-rounds.nextjoblist.com/questions) • [🏢 Companies](https://interview-rounds.nextjoblist.com/companies) • [🎯 Rounds](https://interview-rounds.nextjoblist.com/rounds/dsa) • [📊 Progress](https://interview-rounds.nextjoblist.com/progress)**
 
 </div>

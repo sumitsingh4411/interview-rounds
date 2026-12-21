@@ -23,7 +23,7 @@ export function generateMetadata(): Metadata {
     title: {
       absolute: `${SITE.name} — Interview questions from ${t.companies} top tech companies, by round`,
     },
-    description: `Free, open-source interview prep: ${t.questions.toLocaleString()} real questions from ${t.companies} top tech companies (Google, Meta, Amazon, Stripe…), mapped to the exact round, role and level. Track what you've solved — no signup.`,
+    description: `${t.questions.toLocaleString()} interview questions from ${t.companies} tech companies (Google, Meta, Amazon, Stripe…), mapped to the exact round, role and level. Free, no signup.`,
     alternates: { canonical: '/' },
   };
 }
@@ -77,15 +77,15 @@ export default function HomePage() {
             </span>
 
             <h1 className="text-gradient mt-5 text-balance font-display text-[2.75rem] leading-[1.02] font-bold tracking-[-0.035em] sm:text-6xl">
-              Know every round
+              Know every round{' '}
               <br />
               before you walk in.
             </h1>
 
             <p className="mt-5 max-w-lg text-[1.05rem] leading-relaxed text-muted">
-              Real interview questions from top companies, mapped to the exact
-              round, role, and level they show up in — so you prep for what you
-              will actually face.
+              Commonly asked interview questions from top companies, mapped to
+              the exact round, role, and level they show up in — so you prep for
+              what you will actually face.
             </p>
 
             <div className="mt-7 max-w-lg">

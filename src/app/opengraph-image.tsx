@@ -3,7 +3,7 @@ import { getTotals } from '@/content/loader';
 import { SITE } from '@/lib/site';
 
 export const alt =
-  'The Loop — real interview questions from top companies, mapped to every round';
+  'The Loop — commonly asked interview questions from top companies, mapped to every round';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -58,7 +58,7 @@ export default function OpengraphImage() {
               maxWidth: 900,
             }}
           >
-            Real interview questions from {t.companies} top tech companies —
+            Commonly asked interview questions from {t.companies} top tech companies —
             mapped to the exact round, role and level.
           </div>
         </div>
@@ -67,7 +67,7 @@ export default function OpengraphImage() {
           {[
             [String(t.companies), 'companies'],
             [t.questions.toLocaleString(), 'questions'],
-            [String(t.interviews), 'experiences'],
+            [String(t.interviews), 'typical loops'],
           ].map(([n, label]) => (
             <div key={label} style={{ display: 'flex', gap: 12, alignItems: 'baseline' }}>
               <span style={{ fontWeight: 700, color: '#ffffff' }}>{n}</span>

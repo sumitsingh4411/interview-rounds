@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { UiRoundMock } from '@/components/UiRoundMock';
 import { Container } from '@/components/ui/Container';
 import { CompanyInterviews } from '@/components/CompanyInterviews';
 import {
@@ -8,12 +9,53 @@ import {
   getInterviewsForCompany,
   getAllCompanySlugs,
   getRelatedCompanies,
+  getInterviewById,
 } from '@/content/loader';
 import { JsonLd } from '@/components/JsonLd';
 import { breadcrumbLd, collectionLd } from '@/lib/seo';
-import { ROLE_LABELS, LEVEL_LABELS, type Role, type Level } from '@/lib/constants';
+import {
+  ROLE_LABELS,
+  LEVEL_LABELS,
+  ROUND_LABELS,
+  ROUND_ORDER,
+  type Role,
+  type Level,
+  type Round,
+} from '@/lib/constants';
+import type { InterviewWithCounts } from '@/content/types';
+
+/** How many example questions each round shows in "Commonly asked by round". */
+const EXAMPLES_PER_ROUND = 4;
+
+/**
+ * A plain summary of a company's loops, from its own questions: the roles covered, the rounds that come up most,
+ * and a few example questions per round. It gives readers (and search engines and AI answers, which quote plain
+ * text) the gist without opening every loop.
+ */
+function companyOverview(interviews: InterviewWithCounts[]) {
+  const questions = interviews.flatMap((iv) => getInterviewById(iv.id)?.questions ?? []);
+  const roles = [...new Set(interviews.map((iv) => ROLE_LABELS[iv.role as Role]))];
+  const byRound = new Map<Round, string[]>();
+  for (const q of questions) {
+    const titles = byRound.get(q.round) ?? [];
+    if (!titles.includes(q.title)) titles.push(q.title);
+    byRound.set(q.round, titles);
+  }
+  const rounds = ROUND_ORDER.filter((r) => byRound.has(r)).map((round) => ({ round, titles: byRound.get(round)! }));
+  const mostAsked = [...rounds].sort((a, b) => b.titles.length - a.titles.length).slice(0, 3).map((r) => ROUND_LABELS[r.round]);
+  return { roles, rounds, mostAsked };
+}
+
+/** "A, B and C". */
+function listOf(items: string[]): string {
+  return items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`;
+}
 
 type PageProps = { params: Promise<{ slug: string }> };
+
+// Every company is prebuilt, so unknown slugs get a real 404. Rendering them on
+// demand would stream a 200 "not found" page (a soft 404 to search engines).
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getAllCompanySlugs().map((slug) => ({ slug }));
@@ -31,11 +73,11 @@ export async function generateMetadata({
 
   return {
     title: `${company.name} interview questions by round`,
-    description: `${questions} real ${company.name} interview questions from ${interviews.length} experiences, mapped round by round — online assessment, DSA, machine coding, system design, hiring manager and behavioral. Filter by role and level. Free, no signup.`,
+    description: `${questions} commonly asked ${company.name} interview questions in ${interviews.length} typical loops, round by round: online assessment, DSA, system design and behavioral.`,
     alternates: { canonical: `/companies/${slug}` },
     openGraph: {
       title: `${company.name} interview questions by round`,
-      description: `${questions} ${company.name} interview questions across ${interviews.length} experiences, mapped to every round.`,
+      description: `${questions} ${company.name} interview questions across ${interviews.length} typical loops, mapped to every round.`,
       type: 'article',
       // Defining `openGraph` replaces the root's object outright, which drops
       // the image injected by app/opengraph-image.tsx. Re-attach it.
@@ -51,6 +93,7 @@ export default async function CompanyPage({ params }: PageProps) {
 
   const interviews = getInterviewsForCompany(company.id);
   const related = getRelatedCompanies(slug);
+  const overview = companyOverview(interviews);
 
   return (
     <Container className="py-12">
@@ -65,7 +108,7 @@ export default async function CompanyPage({ params }: PageProps) {
         data={collectionLd({
           path: `/companies/${slug}`,
           name: `${company.name} interview questions by round`,
-          description: `Real ${company.name} interview experiences, mapped round by round.`,
+          description: `Commonly asked ${company.name} interview questions, mapped round by round.`,
           items: interviews.map((iv) => ({
             name: `${LEVEL_LABELS[iv.level as Level]} ${ROLE_LABELS[iv.role as Role]} — ${company.name}`,
             path: `/interviews/${iv.id}`,
@@ -102,16 +145,49 @@ export default async function CompanyPage({ params }: PageProps) {
           {company.description ? (
             <p className="mt-2 max-w-2xl text-muted">{company.description}</p>
           ) : null}
-          <p className="mt-3 font-mono text-xs text-faint">
-            {interviews.length} interview{interviews.length === 1 ? '' : 's'}{' '}
-            shared — read how each round went.
-          </p>
+          {overview.rounds.length > 0 ? (
+            <p className="mt-3 max-w-2xl text-sm text-muted">
+              The {interviews.length} typical {company.name} loop{interviews.length === 1 ? '' : 's'} here cover{' '}
+              {listOf(overview.roles)} roles, built from commonly asked questions. The rounds with the most questions
+              are {listOf(overview.mostAsked)}.
+            </p>
+          ) : null}
         </div>
       </header>
+
+      <UiRoundMock slug={slug} name={company.name} placement="company-mock" className="mt-8 max-w-2xl" />
 
       <div className="mt-10">
         <CompanyInterviews interviews={interviews} />
       </div>
+
+      {overview.rounds.length > 0 ? (
+        <section aria-labelledby="by-round-heading" className="mt-14 border-t border-line pt-8">
+          <h2 id="by-round-heading" className="font-display text-lg font-semibold text-fg">
+            Commonly asked {company.name} questions by round
+          </h2>
+          <div className="mt-5 grid gap-6 sm:grid-cols-2">
+            {overview.rounds.map(({ round, titles }) => (
+              <div key={round}>
+                <h3 className="text-sm font-semibold text-fg">
+                  {ROUND_LABELS[round]}{' '}
+                  <span className="font-normal text-faint">
+                    · {titles.length} question{titles.length === 1 ? '' : 's'}
+                  </span>
+                </h3>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
+                  {titles.slice(0, EXAMPLES_PER_ROUND).map((title) => (
+                    <li key={title}>{title}</li>
+                  ))}
+                </ul>
+                <Link href={`/rounds/${round}`} className="mt-2 inline-block text-sm text-brand hover:underline">
+                  {ROUND_LABELS[round]} questions at every company
+                </Link>
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       {related.length > 0 ? (
         <section aria-labelledby="related-heading" className="mt-14 border-t border-line pt-8">

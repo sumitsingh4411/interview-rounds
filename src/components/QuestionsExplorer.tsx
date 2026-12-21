@@ -19,19 +19,9 @@ import {
 import { useSolved } from '@/lib/solved';
 import { SolvedCheckbox } from './SolvedCheckbox';
 import { RoundBadge, LevelBadge, DifficultyBadge } from './ui/badges';
+import { QUESTIONS_PAGE, type QuestionEntry } from '@/lib/question-index';
 
-type Entry = {
-  id: string;
-  title: string;
-  company: string;
-  companySlug: string;
-  interviewId: string;
-  role: Role;
-  level: Level;
-  round: Round;
-  difficulty: Difficulty | null;
-  tags: string[];
-};
+type Entry = QuestionEntry;
 
 type SolvedView = 'all' | 'unsolved' | 'solved';
 type Sort = 'default' | 'az' | 'difficulty';
@@ -44,7 +34,7 @@ type Facets = {
 };
 
 const EMPTY_FACETS: Facets = { round: [], role: [], level: [], difficulty: [] };
-const PAGE = 60;
+const PAGE = QUESTIONS_PAGE;
 
 // Both the header and every row share this template so the columns line up.
 const COLS =
@@ -80,7 +70,12 @@ function FunnelIcon() {
   );
 }
 
-export function QuestionsExplorer() {
+/**
+ * `initial` is the first page of the index and its total, rendered by the server, so the page has real questions in
+ * its HTML (for readers on slow connections, search engines and AI tools) before the full index arrives. The first
+ * rows are the same either way, so nothing moves when it does.
+ */
+export function QuestionsExplorer({ initial }: { initial?: { entries: Entry[]; total: number } }) {
   const solved = useSolved();
   const [entries, setEntries] = useState<Entry[] | null>(null);
   const [query, setQuery] = useState('');
@@ -125,9 +120,10 @@ export function QuestionsExplorer() {
 
   // Filters (everything except the solved view — see below) narrow the list.
   const preSolved = useMemo(() => {
-    if (!entries) return [];
+    const source = entries ?? initial?.entries;
+    if (!source) return [];
     const tokens = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    let list = entries.filter((e) => {
+    let list = source.filter((e) => {
       if (facets.round.length && !facets.round.includes(e.round)) return false;
       if (facets.role.length && !facets.role.includes(e.role)) return false;
       if (facets.level.length && !facets.level.includes(e.level)) return false;
@@ -150,7 +146,7 @@ export function QuestionsExplorer() {
       );
     }
     return list;
-  }, [entries, facets, query, sort]);
+  }, [entries, initial, facets, query, sort]);
 
   // The solved view is applied last so the "X of Y solved" tally reflects the
   // active filters, and toggling a row while on "Unsolved" removes it live.
@@ -167,6 +163,8 @@ export function QuestionsExplorer() {
   );
 
   const shown = filtered.slice(0, visible);
+  // Until the full index loads, the server's total stands in for the count.
+  const count = entries ? filtered.length : (initial?.total ?? 0);
   const facetCount =
     facets.round.length +
     facets.role.length +
@@ -355,9 +353,9 @@ export function QuestionsExplorer() {
       {/* ── Tally ─────────────────────────────────────────────────── */}
       <div className="mt-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <p className="text-sm text-muted">
-          <span className="font-mono text-fg">{filtered.length.toLocaleString()}</span>{' '}
+          <span className="font-mono text-fg">{count.toLocaleString()}</span>{' '}
           {activeFilters > 0 || solvedView !== 'all' ? 'matching' : 'total'} question
-          {filtered.length === 1 ? '' : 's'}
+          {count === 1 ? '' : 's'}
           {entries ? (
             <span className="text-faint">
               {' '}
@@ -395,7 +393,7 @@ export function QuestionsExplorer() {
           <span className="hidden md:block">Difficulty</span>
         </div>
 
-        {entries === null ? (
+        {entries === null && !initial ? (
           <div className="space-y-px">
             {Array.from({ length: 8 }).map((_, i) => (
               <div key={i} className="h-14 animate-pulse bg-surface-2/40" />

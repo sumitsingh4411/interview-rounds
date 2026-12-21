@@ -21,6 +21,10 @@ import {
 
 type PageProps = { params: Promise<{ round: string }> };
 
+// Only the known rounds exist, so anything else gets a real 404 instead of a
+// streamed 200 "not found" page (a soft 404 to search engines).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return ROUND_ORDER.map((round) => ({ round }));
 }
@@ -36,7 +40,7 @@ export async function generateMetadata({
 
   return {
     title: `${ROUND_LABELS[valid]} interview questions`,
-    description: `${total.toLocaleString()} ${ROUND_LABELS[valid]} interview questions asked at top tech companies. ${ROUND_DESCRIPTIONS[valid]} Filter by role and level — free, no signup.`,
+    description: `${total.toLocaleString()} ${ROUND_LABELS[valid]} interview questions from top tech companies. ${ROUND_DESCRIPTIONS[valid]} Filter by role and level.`,
     alternates: { canonical: `/rounds/${valid}` },
     openGraph: {
       title: `${ROUND_LABELS[valid]} interview questions`,

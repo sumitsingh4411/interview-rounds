@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="52" viewBox="0 0 192 52" role="img" aria-label="Buy me a coffee">
+  <title>Buy me a coffee</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe39c"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="191" height="51" rx="12" fill="url(#bg)" stroke="#3b2410" stroke-opacity="0.22"/>
+  <!-- The same cup as the site's footer button (src/components/CoffeeButton.tsx), drawn at 24px. -->
+  <g transform="translate(16 13) scale(1.08)" fill="none" stroke="#3b2410" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 2.5c-.9.9-.9 1.9 0 2.8M12.5 2.5c-.9.9-.9 1.9 0 2.8"/>
+    <path d="M4.5 8h12v5.5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8Z" fill="#3b2410" fill-opacity="0.18"/>
+    <path d="M16.5 9.5h1.25a2.75 2.75 0 0 1 0 5.5H16"/>
+    <path d="M3.5 21.25h15"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#3b2410">
+    <text x="52" y="31.5" font-size="16" font-weight="700">Buy me a coffee</text>
+  </g>
+</svg>

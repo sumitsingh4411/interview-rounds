@@ -16,6 +16,7 @@ export function InterviewCard({
 }) {
   const role = interview.role as Role;
   const level = interview.level as Level;
+  const curated = interview.sourceType === 'curated';
   const title =
     interview.title ?? `${LEVEL_LABELS[level]} · ${ROLE_LABELS[role]}`;
 
@@ -27,7 +28,8 @@ export function InterviewCard({
       <div className="flex flex-wrap items-center gap-1.5">
         <RoleBadge role={role} />
         <LevelBadge level={level} />
-        <OutcomeBadge outcome={interview.outcome as Outcome} />
+        {/* Curated loops have no candidate, so no outcome (see the interview page). */}
+        {curated ? null : <OutcomeBadge outcome={interview.outcome as Outcome} />}
       </div>
 
       <h3 className="mt-3 font-display text-lg font-semibold text-fg">
@@ -44,7 +46,7 @@ export function InterviewCard({
           {interview.roundCount} round{interview.roundCount === 1 ? '' : 's'} ·{' '}
           {interview.questionCount} question
           {interview.questionCount === 1 ? '' : 's'}
-          {interview.year ? ` · ${interview.year}` : ''}
+          {!curated && interview.year ? ` · ${interview.year}` : ''}
         </span>
         <span
           aria-hidden

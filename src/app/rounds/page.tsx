@@ -16,11 +16,11 @@ export function generateMetadata(): Metadata {
   const t = getTotals();
   return {
     title: 'Interview rounds',
-    description: `The 8 interview rounds explained — online assessment, DSA, machine coding, low-level & system design, tech deep-dive, hiring manager and behavioral — with ${t.questions.toLocaleString()} real questions from ${t.companies} companies mapped to each.`,
+    description: `The 8 interview rounds explained — online assessment, DSA, machine coding, low-level & system design, tech deep-dive, hiring manager and behavioral — with ${t.questions.toLocaleString()} questions from ${t.companies} companies mapped to each.`,
     alternates: { canonical: '/rounds' },
     openGraph: {
       title: 'Interview rounds, explained',
-      description: `The 8 rounds every tech loop is built from, with real questions mapped to each.`,
+      description: `The 8 rounds every tech loop is built from, with commonly asked questions mapped to each.`,
       type: 'article',
       images: ['/opengraph-image'],
     },
@@ -62,7 +62,7 @@ export default function RoundsIndexPage() {
         <p className="mt-3 text-lg text-muted">
           A real interview isn&apos;t a pile of problems — it&apos;s a sequence of
           rounds, and each one tests something different. Here&apos;s every stage,
-          with {totals.questions.toLocaleString()} real questions from{' '}
+          with {totals.questions.toLocaleString()} commonly asked questions from{' '}
           {totals.companies} companies mapped to it.
         </p>
       </header>

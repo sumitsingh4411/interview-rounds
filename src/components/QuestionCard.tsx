@@ -90,7 +90,7 @@ export function QuestionCard({
               key={l.label}
               href={l.href}
               target="_blank"
-              rel="noopener noreferrer"
+              rel={l.platform === 'uiround' ? 'nofollow noopener' : 'noopener noreferrer'}
               className={`practice-chip practice-${l.platform}`}
             >
               <span aria-hidden className="dot" />

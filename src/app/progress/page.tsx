@@ -7,6 +7,8 @@ export const metadata: Metadata = {
   description:
     'Track which interview questions you have solved — by round, role, level and company. Stored in your browser, no account needed.',
   alternates: { canonical: '/progress' },
+  // Each visitor's own ticks, kept in their browser: nothing for a search engine to show.
+  robots: { index: false, follow: true },
 };
 
 export default function ProgressPage() {

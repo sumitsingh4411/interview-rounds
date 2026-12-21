@@ -1,7 +1,9 @@
 import type { Round } from './constants';
 import { leetcodeSlug } from './leetcode';
+import { uiRoundUrl } from './site';
+import { uiRoundQuestion } from './uiround-questions';
 
-export type PracticePlatform = 'leetcode' | 'gfg' | 'search';
+export type PracticePlatform = 'uiround' | 'leetcode' | 'gfg' | 'search';
 
 export type PracticeLink = {
   label: string;
@@ -22,6 +24,7 @@ function query(title: string): string {
 /**
  * Where to actually practise a question.
  *
+ * - UIRound when it has a question that practises the same thing (pairs chosen by hand).
  * - LeetCode only when the question maps to a real problem (slug verified by
  *   `npm run verify:leetcode`). A search link that finds nothing is worse than
  *   no link, and "Aptitude and logical-reasoning section" is not on LeetCode.
@@ -34,6 +37,17 @@ export function practiceLinks(title: string, round: Round): PracticeLink[] {
   if (NO_PRACTICE.includes(round)) return [];
 
   const links: PracticeLink[] = [];
+
+  const match = uiRoundQuestion(title);
+  if (match) {
+    links.push({
+      label: match.free ? 'UIRound (free)' : 'UIRound',
+      short: 'UIR',
+      href: uiRoundUrl('question', `/questions/${match.slug}`),
+      platform: 'uiround',
+    });
+  }
+
   const slug = leetcodeSlug(title);
 
   if (slug) {

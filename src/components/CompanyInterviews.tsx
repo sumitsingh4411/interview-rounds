@@ -48,7 +48,7 @@ export function CompanyInterviews({
           <div className="rounded-xl border border-line bg-surface p-8 text-center">
             <p className="text-fg">No interviews match these filters.</p>
             <p className="mt-1 text-sm text-muted">
-              Try clearing a filter to see more experiences.
+              Try clearing a filter to see more loops.
             </p>
           </div>
         )}
