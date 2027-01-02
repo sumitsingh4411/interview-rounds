@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Kth smallest element in a BST. | 🟡 Medium | `tree` `bst` | [LC](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Kth%20smallest%20element%20in%20a%20BST) |
-| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
-| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
+| Kth smallest element in a BST. | 🟡 Medium | `tree` `bst` | [UIR](https://uiround.com/questions/find-the-k-th-smallest-value-and-the-in-order-successor-in-a-bst?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Kth%20smallest%20element%20in%20a%20BST) |
+| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [UIR](https://uiround.com/questions/find-the-fewest-meeting-rooms-needed-for-a-list-of-meetings?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
+| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [UIR](https://uiround.com/questions/find-the-lowest-common-ancestor-in-a-bst-and-in-a-plain-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -43,7 +43,7 @@ _Build a working component or service under time pressure._
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
 | Implement a JSON config loader with env overrides. | 🟢 Easy | `config` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20JSON%20config%20loader%20with%20env%20overrides) · [Search](https://www.google.com/search?q=Implement%20a%20JSON%20config%20loader%20with%20env%20overrides) |
-| Build an in-memory rate limiter as a middleware. | 🟡 Medium | `rate-limit` `middleware` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20an%20in-memory%20rate%20limiter%20as%20a%20middleware) · [Search](https://www.google.com/search?q=Build%20an%20in-memory%20rate%20limiter%20as%20a%20middleware) |
+| Build an in-memory rate limiter as a middleware. | 🟡 Medium | `rate-limit` `middleware` | [UIR](https://uiround.com/questions/implement-a-sliding-window-rate-limiter?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20an%20in-memory%20rate%20limiter%20as%20a%20middleware) · [Search](https://www.google.com/search?q=Build%20an%20in-memory%20rate%20limiter%20as%20a%20middleware) |
 
 ## Round 3 · System Design
 <!-- round: system_design -->
@@ -53,7 +53,7 @@ _High-level architecture of a large-scale system._
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
 | Design a webhook delivery system with retries. | 🟡 Medium | `reliability` `queues` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20webhook%20delivery%20system%20with%20retries) · [Search](https://www.google.com/search?q=Design%20a%20webhook%20delivery%20system%20with%20retries) |
-| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
+| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [UIR](https://uiround.com/questions/design-feature-flags-and-a-b-tests-that-cause-no-flicker-or-layout-shift?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
 
 ## Round 4 · Tech Deep-Dive
 <!-- round: tech_deep_dive -->

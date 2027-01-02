@@ -3,7 +3,10 @@ import { Space_Grotesk, IBM_Plex_Sans, IBM_Plex_Mono } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { SITE } from '@/lib/site';
+import { OG_ALT, SITE } from '@/lib/site';
+
+// The share card (app/og.png/route.tsx), on every page unless a page sets its own.
+const OG_IMAGE = { url: '/og.png', width: 1200, height: 630, type: 'image/png', alt: OG_ALT };
 
 const display = Space_Grotesk({
   subsets: ['latin'],
@@ -56,9 +59,8 @@ export const metadata: Metadata = {
   authors: [{ name: SITE.name, url: SITE.url }],
   creator: SITE.name,
   category: 'education',
-  // Set GOOGLE_SITE_VERIFICATION (and optionally BING_SITE_VERIFICATION) in the
-  // Vercel project to verify ownership via a meta tag — no redeploy of code
-  // needed, just the env var. Omitted from the output when unset.
+  // Set GOOGLE_SITE_VERIFICATION (and optionally BING_SITE_VERIFICATION) as repository variables; the Pages workflow
+  // (.github/workflows/pages.yml) passes them to the build. Omitted from the output when unset.
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION,
     other: process.env.BING_SITE_VERIFICATION
@@ -82,11 +84,13 @@ export const metadata: Metadata = {
     url: SITE.url,
     locale: 'en_US',
     type: 'website',
+    images: [OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${SITE.name} — ${SITE.tagline}`,
     description: SITE.description,
+    images: [OG_IMAGE],
   },
 };
 

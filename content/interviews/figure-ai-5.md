@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Pacific Atlantic water flow. | 🟡 Medium | `dfs` `grid` | [LC](https://leetcode.com/problems/pacific-atlantic-water-flow/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pacific%20Atlantic%20water%20flow) |
-| Reverse nodes in k-group. | 🔴 Hard | `linked-list` | [LC](https://leetcode.com/problems/reverse-nodes-in-k-group/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20nodes%20in%20k-group) |
-| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
+| Pacific Atlantic water flow. | 🟡 Medium | `dfs` `grid` | [UIR](https://uiround.com/questions/find-the-cells-that-drain-to-both-oceans-of-a-height-map?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/pacific-atlantic-water-flow/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pacific%20Atlantic%20water%20flow) |
+| Reverse nodes in k-group. | 🔴 Hard | `linked-list` | [UIR](https://uiround.com/questions/reverse-a-linked-list-in-groups-of-k-nodes-leaving-a-short-last-group-as-it-is?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/reverse-nodes-in-k-group/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20nodes%20in%20k-group) |
+| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [UIR](https://uiround.com/questions/order-courses-by-their-prerequisites-with-topological-sort-and-detect-a-cycle?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -40,8 +40,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a search autocomplete at Google scale. | 🔴 Hard | `trie` `ranking` `cache` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20search%20autocomplete%20at%20Google%20scale) · [Search](https://www.google.com/search?q=Design%20a%20search%20autocomplete%20at%20Google%20scale) |
-| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
+| Design a search autocomplete at Google scale. | 🔴 Hard | `trie` `ranking` `cache` | [UIR](https://uiround.com/questions/design-an-autocomplete-system-serving-millions-of-users?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20search%20autocomplete%20at%20Google%20scale) · [Search](https://www.google.com/search?q=Design%20a%20search%20autocomplete%20at%20Google%20scale) |
+| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [UIR](https://uiround.com/questions/design-frontend-observability-errors-real-user-metrics-source-maps-and-sampling?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a form-state library with validation rules. | 🟡 Medium | `oop` `api-design` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20form-state%20library%20with%20validation%20rules) · [Search](https://www.google.com/search?q=Design%20a%20form-state%20library%20with%20validation%20rules) |
+| Design a form-state library with validation rules. | 🟡 Medium | `oop` `api-design` | [UIR](https://uiround.com/questions/design-a-form-library-for-a-large-app-validation-async-checks-field-arrays-performance-and-server-errors?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20form-state%20library%20with%20validation%20rules) · [Search](https://www.google.com/search?q=Design%20a%20form-state%20library%20with%20validation%20rules) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

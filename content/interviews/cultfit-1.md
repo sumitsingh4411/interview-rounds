@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
-| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
-| Sliding window maximum. | 🔴 Hard | `deque` `sliding-window` | [LC](https://leetcode.com/problems/sliding-window-maximum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sliding%20window%20maximum) |
+| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [UIR](https://uiround.com/questions/find-the-maximum-subarray-with-kadane-s-algorithm-and-the-best-time-to-buy-and-sell-a-stock?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
+| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [UIR](https://uiround.com/questions/find-the-longest-run-of-consecutive-integers-in-o-n?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
+| Sliding window maximum. | 🔴 Hard | `deque` `sliding-window` | [UIR](https://uiround.com/questions/find-the-sliding-window-maximum-in-o-n-with-a-monotonic-deque?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/sliding-window-maximum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sliding%20window%20maximum) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -40,7 +40,7 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a background job runner with priorities. | 🟡 Medium | `queue` `workers` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20background%20job%20runner%20with%20priorities) · [Search](https://www.google.com/search?q=Build%20a%20background%20job%20runner%20with%20priorities) |
+| Build a background job runner with priorities. | 🟡 Medium | `queue` `workers` | [UIR](https://uiround.com/questions/build-a-time-sliced-task-runner-with-priority-lanes-cancellation-and-starvation-protection?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20background%20job%20runner%20with%20priorities) · [Search](https://www.google.com/search?q=Build%20a%20background%20job%20runner%20with%20priorities) |
 | Implement an idempotent "charge" endpoint. | 🔴 Hard | `idempotency` `payments` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20an%20idempotent%20%22charge%22%20endpoint) · [Search](https://www.google.com/search?q=Implement%20an%20idempotent%20%22charge%22%20endpoint) |
 
 ## Round 3 · Low-Level Design
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design an in-memory file system. | 🔴 Hard | `oop` `trees` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20in-memory%20file%20system) · [Search](https://www.google.com/search?q=Design%20an%20in-memory%20file%20system) |
+| Design an in-memory file system. | 🔴 Hard | `oop` `trees` | [UIR](https://uiround.com/questions/model-a-file-system-o-1-path-lookup-create-get-set-print-the-tree-and-composable-search-filters?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20in-memory%20file%20system) · [Search](https://www.google.com/search?q=Design%20an%20in-memory%20file%20system) |
 
 ## Round 4 · Tech Deep-Dive
 <!-- round: tech_deep_dive -->

@@ -40,9 +40,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Contains duplicate. | 🟢 Easy | `array` `hashmap` | [LC](https://leetcode.com/problems/contains-duplicate/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Contains%20duplicate) |
-| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
-| Pow(x, n). | 🟡 Medium | `math` `recursion` | [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
+| Contains duplicate. | 🟢 Easy | `array` `hashmap` | [UIR](https://uiround.com/questions/check-whether-any-value-appears-twice-in-a-list?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/contains-duplicate/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Contains%20duplicate) |
+| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [UIR](https://uiround.com/questions/order-courses-by-their-prerequisites-with-topological-sort-and-detect-a-cycle?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
+| Pow(x, n). | 🟡 Medium | `math` `recursion` | [UIR](https://uiround.com/questions/implement-fast-exponentiation-and-an-integer-square-root-without-math-pow-or-math-sqrt?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
 
 ## Round 3 · Machine Coding
 <!-- round: machine_coding -->
@@ -51,7 +51,7 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Parse and evaluate a simple expression/DSL. | 🟡 Medium | `parsing` | [GfG](https://www.geeksforgeeks.org/search/?gq=Parse%20and%20evaluate%20a%20simple%20expression%2FDSL) · [Search](https://www.google.com/search?q=Parse%20and%20evaluate%20a%20simple%20expression%2FDSL) |
+| Parse and evaluate a simple expression/DSL. | 🟡 Medium | `parsing` | [UIR](https://uiround.com/questions/tokenize-and-evaluate-arithmetic-expressions-without-eval-precedence-unary-minus-and-parentheses?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Parse%20and%20evaluate%20a%20simple%20expression%2FDSL) · [Search](https://www.google.com/search?q=Parse%20and%20evaluate%20a%20simple%20expression%2FDSL) |
 | Implement a bulk-upsert endpoint with validation. | 🟡 Medium | `api` `validation` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20bulk-upsert%20endpoint%20with%20validation) · [Search](https://www.google.com/search?q=Implement%20a%20bulk-upsert%20endpoint%20with%20validation) |
 
 ## Round 4 · Tech Deep-Dive

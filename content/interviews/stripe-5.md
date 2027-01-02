@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
-| Diameter of a binary tree. | 🟢 Easy | `tree` `dfs` | [LC](https://leetcode.com/problems/diameter-of-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Diameter%20of%20a%20binary%20tree) |
-| Maximum depth of a binary tree. | 🟢 Easy | `tree` `dfs` | [LC](https://leetcode.com/problems/maximum-depth-of-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Maximum%20depth%20of%20a%20binary%20tree) |
+| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [UIR](https://uiround.com/questions/order-courses-by-their-prerequisites-with-topological-sort-and-detect-a-cycle?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
+| Diameter of a binary tree. | 🟢 Easy | `tree` `dfs` | [UIR](https://uiround.com/questions/find-the-diameter-of-a-binary-tree-and-its-maximum-path-sum?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/diameter-of-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Diameter%20of%20a%20binary%20tree) |
+| Maximum depth of a binary tree. | 🟢 Easy | `tree` `dfs` | [UIR](https://uiround.com/questions/mirror-a-binary-tree-and-find-its-maximum-depth?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/maximum-depth-of-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Maximum%20depth%20of%20a%20binary%20tree) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -40,8 +40,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a key-value store with TTL expiry. | 🟡 Medium | `cache` `ttl` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20key-value%20store%20with%20TTL%20expiry) · [Search](https://www.google.com/search?q=Build%20a%20key-value%20store%20with%20TTL%20expiry) |
-| Implement a job queue with retries and backoff. | 🔴 Hard | `queue` `reliability` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20job%20queue%20with%20retries%20and%20backoff) · [Search](https://www.google.com/search?q=Implement%20a%20job%20queue%20with%20retries%20and%20backoff) |
+| Build a key-value store with TTL expiry. | 🟡 Medium | `cache` `ttl` | [UIR](https://uiround.com/questions/wrap-localstorage-with-per-key-expiry-sliding-renewals-time-left-and-pruning?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20key-value%20store%20with%20TTL%20expiry) · [Search](https://www.google.com/search?q=Build%20a%20key-value%20store%20with%20TTL%20expiry) |
+| Implement a job queue with retries and backoff. | 🔴 Hard | `queue` `reliability` | [UIR](https://uiround.com/questions/build-a-job-queue-with-retries-exponential-backoff-and-a-dead-letter-list?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20job%20queue%20with%20retries%20and%20backoff) · [Search](https://www.google.com/search?q=Implement%20a%20job%20queue%20with%20retries%20and%20backoff) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -59,9 +59,9 @@ _Deep questions on your core stack and fundamentals._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Trade-offs of gRPC vs REST vs GraphQL. | 🟡 Medium | `api-design` | [GfG](https://www.geeksforgeeks.org/search/?gq=Trade-offs%20of%20gRPC%20vs%20REST%20vs%20GraphQL) · [Search](https://www.google.com/search?q=Trade-offs%20of%20gRPC%20vs%20REST%20vs%20GraphQL) |
+| Trade-offs of gRPC vs REST vs GraphQL. | 🟡 Medium | `api-design` | [UIR](https://uiround.com/answers/grpc-vs-rest-which-should-a-frontend-use?utm_source=interview-rounds&utm_medium=github&utm_campaign=answer) · [GfG](https://www.geeksforgeeks.org/search/?gq=Trade-offs%20of%20gRPC%20vs%20REST%20vs%20GraphQL) · [Search](https://www.google.com/search?q=Trade-offs%20of%20gRPC%20vs%20REST%20vs%20GraphQL) |
 | How does a write-ahead log guarantee durability? | 🔴 Hard | `databases` | [GfG](https://www.geeksforgeeks.org/search/?gq=How%20does%20a%20write-ahead%20log%20guarantee%20durability) · [Search](https://www.google.com/search?q=How%20does%20a%20write-ahead%20log%20guarantee%20durability) |
-| Explain how DNS resolution works end to end. | 🟡 Medium | `networking` | [GfG](https://www.geeksforgeeks.org/search/?gq=Explain%20how%20DNS%20resolution%20works%20end%20to%20end) · [Search](https://www.google.com/search?q=Explain%20how%20DNS%20resolution%20works%20end%20to%20end) |
+| Explain how DNS resolution works end to end. | 🟡 Medium | `networking` | [UIR](https://uiround.com/answers/how-does-dns-resolution-work?utm_source=interview-rounds&utm_medium=github&utm_campaign=answer) · [GfG](https://www.geeksforgeeks.org/search/?gq=Explain%20how%20DNS%20resolution%20works%20end%20to%20end) · [Search](https://www.google.com/search?q=Explain%20how%20DNS%20resolution%20works%20end%20to%20end) |
 
 ## Round 5 · Behavioral / HR
 <!-- round: behavioral -->

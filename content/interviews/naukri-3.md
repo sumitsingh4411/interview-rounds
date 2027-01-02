@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Coin change — fewest coins to make an amount. | 🟡 Medium | `dp` | [LC](https://leetcode.com/problems/coin-change/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Coin%20change%20%E2%80%94%20fewest%20coins%20to%20make%20an%20amount) |
-| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
-| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
+| Coin change — fewest coins to make an amount. | 🟡 Medium | `dp` | [UIR](https://uiround.com/questions/solve-coin-change-with-bottom-up-dp-fewest-coins-number-of-ways-and-why-greedy-fails?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/coin-change/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Coin%20change%20%E2%80%94%20fewest%20coins%20to%20make%20an%20amount) |
+| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [UIR](https://uiround.com/questions/find-the-maximum-path-sum-in-a-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
+| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [UIR](https://uiround.com/questions/find-the-fewest-meeting-rooms-needed-for-a-list-of-meetings?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -40,8 +40,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a to-do app with filters and localStorage persistence. | 🟢 Easy | `react` `state` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20to-do%20app%20with%20filters%20and%20localStorage%20persistence) · [Search](https://www.google.com/search?q=Build%20a%20to-do%20app%20with%20filters%20and%20localStorage%20persistence) |
-| Build an accessible tabs component with keyboard nav. | 🟡 Medium | `react` `a11y` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20an%20accessible%20tabs%20component%20with%20keyboard%20nav) · [Search](https://www.google.com/search?q=Build%20an%20accessible%20tabs%20component%20with%20keyboard%20nav) |
+| Build a to-do app with filters and localStorage persistence. | 🟢 Easy | `react` `state` | [UIR](https://uiround.com/questions/build-a-todo-list-app-in-react-with-editing-filters-and-persistence?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20to-do%20app%20with%20filters%20and%20localStorage%20persistence) · [Search](https://www.google.com/search?q=Build%20a%20to-do%20app%20with%20filters%20and%20localStorage%20persistence) |
+| Build an accessible tabs component with keyboard nav. | 🟡 Medium | `react` `a11y` | [UIR](https://uiround.com/questions/build-a-compound-tabs-component-with-full-aria-and-roving-tabindex?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20an%20accessible%20tabs%20component%20with%20keyboard%20nav) · [Search](https://www.google.com/search?q=Build%20an%20accessible%20tabs%20component%20with%20keyboard%20nav) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a drag-and-drop framework abstraction. | 🔴 Hard | `oop` `dnd` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20drag-and-drop%20framework%20abstraction) · [Search](https://www.google.com/search?q=Design%20a%20drag-and-drop%20framework%20abstraction) |
+| Design a drag-and-drop framework abstraction. | 🔴 Hard | `oop` `dnd` | [UIR](https://uiround.com/questions/design-an-accessible-drag-and-drop-library-for-kanban-boards-pointer-keyboard-and-screen-reader-support?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20drag-and-drop%20framework%20abstraction) · [Search](https://www.google.com/search?q=Design%20a%20drag-and-drop%20framework%20abstraction) |
 
 ## Round 4 · Tech Deep-Dive
 <!-- round: tech_deep_dive -->
@@ -59,9 +59,9 @@ _Deep questions on your core stack and fundamentals._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Difference between CSS Grid and Flexbox — when to use each. | 🟢 Easy | `css` `layout` | [GfG](https://www.geeksforgeeks.org/search/?gq=Difference%20between%20CSS%20Grid%20and%20Flexbox%20%E2%80%94%20when%20to%20use%20each) · [Search](https://www.google.com/search?q=Difference%20between%20CSS%20Grid%20and%20Flexbox%20%E2%80%94%20when%20to%20use%20each) |
-| Explain the difference between == and === and coercion. | 🟢 Easy | `javascript` | [GfG](https://www.geeksforgeeks.org/search/?gq=Explain%20the%20difference%20between%20%3D%3D%20and%20%3D%3D%3D%20and%20coercion) · [Search](https://www.google.com/search?q=Explain%20the%20difference%20between%20%3D%3D%20and%20%3D%3D%3D%20and%20coercion) |
-| Explain the difference between SSR, SSG, and ISR. | 🟡 Medium | `ssr` `rendering` | [GfG](https://www.geeksforgeeks.org/search/?gq=Explain%20the%20difference%20between%20SSR%2C%20SSG%2C%20and%20ISR) · [Search](https://www.google.com/search?q=Explain%20the%20difference%20between%20SSR%2C%20SSG%2C%20and%20ISR) |
+| Difference between CSS Grid and Flexbox — when to use each. | 🟢 Easy | `css` `layout` | [UIR](https://uiround.com/answers/flexbox-vs-grid-when-to-use-which?utm_source=interview-rounds&utm_medium=github&utm_campaign=answer) · [GfG](https://www.geeksforgeeks.org/search/?gq=Difference%20between%20CSS%20Grid%20and%20Flexbox%20%E2%80%94%20when%20to%20use%20each) · [Search](https://www.google.com/search?q=Difference%20between%20CSS%20Grid%20and%20Flexbox%20%E2%80%94%20when%20to%20use%20each) |
+| Explain the difference between == and === and coercion. | 🟢 Easy | `javascript` | [UIR](https://uiround.com/questions/predict-the-results-of-type-coercion-and-equality-puzzles?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Explain%20the%20difference%20between%20%3D%3D%20and%20%3D%3D%3D%20and%20coercion) · [Search](https://www.google.com/search?q=Explain%20the%20difference%20between%20%3D%3D%20and%20%3D%3D%3D%20and%20coercion) |
+| Explain the difference between SSR, SSG, and ISR. | 🟡 Medium | `ssr` `rendering` | [UIR](https://uiround.com/questions/choose-a-rendering-strategy-per-route-for-a-marketplace?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Explain%20the%20difference%20between%20SSR%2C%20SSG%2C%20and%20ISR) · [Search](https://www.google.com/search?q=Explain%20the%20difference%20between%20SSR%2C%20SSG%2C%20and%20ISR) |
 
 ## Round 5 · Behavioral / HR
 <!-- round: behavioral -->

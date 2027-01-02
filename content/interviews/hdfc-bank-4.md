@@ -43,7 +43,7 @@ _Data structures & algorithms on a whiteboard or shared editor._
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
 | Remove duplicate characters from a string. | 🟢 Easy | `string` | [GfG](https://www.geeksforgeeks.org/search/?gq=Remove%20duplicate%20characters%20from%20a%20string) · [Search](https://www.google.com/search?q=Remove%20duplicate%20characters%20from%20a%20string) |
-| Check whether a number is an Armstrong number. | 🟢 Easy | `math` | [GfG](https://www.geeksforgeeks.org/search/?gq=Check%20whether%20a%20number%20is%20an%20Armstrong%20number) · [Search](https://www.google.com/search?q=Check%20whether%20a%20number%20is%20an%20Armstrong%20number) |
+| Check whether a number is an Armstrong number. | 🟢 Easy | `math` | [UIR](https://uiround.com/questions/check-armstrong-numbers-of-any-length-exactly-and-list-them-in-a-range?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Check%20whether%20a%20number%20is%20an%20Armstrong%20number) · [Search](https://www.google.com/search?q=Check%20whether%20a%20number%20is%20an%20Armstrong%20number) |
 
 ## Round 3 · Tech Deep-Dive
 <!-- round: tech_deep_dive -->

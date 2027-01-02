@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Jump game. | 🟡 Medium | `greedy` `dp` | [LC](https://leetcode.com/problems/jump-game/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Jump%20game) |
-| Rotting oranges. | 🟡 Medium | `bfs` `grid` | [LC](https://leetcode.com/problems/rotting-oranges/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Rotting%20oranges) |
-| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
+| Jump game. | 🟡 Medium | `greedy` `dp` | [UIR](https://uiround.com/questions/decide-whether-you-can-jump-to-the-end-of-an-array-and-the-fewest-jumps?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/jump-game/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Jump%20game) |
+| Rotting oranges. | 🟡 Medium | `bfs` `grid` | [UIR](https://uiround.com/questions/solve-grid-bfs-problems-count-islands-and-minutes-until-every-orange-rots?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/rotting-oranges/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Rotting%20oranges) |
+| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [UIR](https://uiround.com/questions/find-the-maximum-path-sum-in-a-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a keyboard-shortcut registry. | 🟡 Medium | `oop` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20keyboard-shortcut%20registry) · [Search](https://www.google.com/search?q=Design%20a%20keyboard-shortcut%20registry) |
+| Design a keyboard-shortcut registry. | 🟡 Medium | `oop` | [UIR](https://uiround.com/questions/build-a-keyboard-shortcut-manager-sequences-like-g-then-i-scopes-where-a-modal-wins-ignored-text-fields-and-conflict-detection?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20keyboard-shortcut%20registry) · [Search](https://www.google.com/search?q=Design%20a%20keyboard-shortcut%20registry) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

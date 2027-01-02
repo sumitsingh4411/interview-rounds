@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Product of array except self. | 🟡 Medium | `array` `prefix-sum` | [LC](https://leetcode.com/problems/product-of-array-except-self/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Product%20of%20array%20except%20self) |
-| Pacific Atlantic water flow. | 🟡 Medium | `dfs` `grid` | [LC](https://leetcode.com/problems/pacific-atlantic-water-flow/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pacific%20Atlantic%20water%20flow) |
-| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
+| Product of array except self. | 🟡 Medium | `array` `prefix-sum` | [UIR](https://uiround.com/questions/find-the-product-of-every-element-except-itself-without-division?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/product-of-array-except-self/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Product%20of%20array%20except%20self) |
+| Pacific Atlantic water flow. | 🟡 Medium | `dfs` `grid` | [UIR](https://uiround.com/questions/find-the-cells-that-drain-to-both-oceans-of-a-height-map?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/pacific-atlantic-water-flow/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pacific%20Atlantic%20water%20flow) |
+| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [UIR](https://uiround.com/questions/find-the-maximum-subarray-with-kadane-s-algorithm-and-the-best-time-to-buy-and-sell-a-stock?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -40,8 +40,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design an image-heavy gallery with lazy loading and a CDN. | 🟡 Medium | `frontend` `perf` `cdn` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) · [Search](https://www.google.com/search?q=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) |
-| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
+| Design an image-heavy gallery with lazy loading and a CDN. | 🟡 Medium | `frontend` `perf` `cdn` | [UIR](https://uiround.com/questions/design-instagram-pinterest-explore-infinite-masonry-grid?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) · [Search](https://www.google.com/search?q=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) |
+| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [UIR](https://uiround.com/questions/design-feature-flags-and-a-b-tests-that-cause-no-flicker-or-layout-shift?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->

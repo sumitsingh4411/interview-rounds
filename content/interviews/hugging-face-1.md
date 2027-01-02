@@ -31,7 +31,7 @@ _Timed online coding / aptitude screen, usually the first filter._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Merge overlapping meeting intervals from a calendar. | 🟡 Medium | `intervals` `sorting` | [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20overlapping%20meeting%20intervals%20from%20a%20calendar) · [Search](https://www.google.com/search?q=Merge%20overlapping%20meeting%20intervals%20from%20a%20calendar) |
+| Merge overlapping meeting intervals from a calendar. | 🟡 Medium | `intervals` `sorting` | [UIR](https://uiround.com/questions/merge-busy-calendar-slots-and-find-free-time-for-a-meeting?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20overlapping%20meeting%20intervals%20from%20a%20calendar) · [Search](https://www.google.com/search?q=Merge%20overlapping%20meeting%20intervals%20from%20a%20calendar) |
 
 ## Round 2 · DSA / Coding
 <!-- round: dsa -->
@@ -40,9 +40,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Valid anagram. | 🟢 Easy | `string` `hashmap` | [LC](https://leetcode.com/problems/valid-anagram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20anagram) |
-| Reverse a linked list. | 🟢 Easy | `linked-list` | [LC](https://leetcode.com/problems/reverse-linked-list/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20a%20linked%20list) |
-| Container with most water. | 🟡 Medium | `two-pointers` `array` | [LC](https://leetcode.com/problems/container-with-most-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Container%20with%20most%20water) |
+| Valid anagram. | 🟢 Easy | `string` `hashmap` | [UIR](https://uiround.com/questions/check-whether-two-strings-are-anagrams?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/valid-anagram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20anagram) |
+| Reverse a linked list. | 🟢 Easy | `linked-list` | [UIR](https://uiround.com/questions/reverse-a-singly-linked-list-iteratively-and-recursively?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/reverse-linked-list/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20a%20linked%20list) |
+| Container with most water. | 🟡 Medium | `two-pointers` `array` | [UIR](https://uiround.com/questions/pick-the-two-walls-that-hold-the-most-water?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/container-with-most-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Container%20with%20most%20water) |
 
 ## Round 3 · Machine Coding
 <!-- round: machine_coding -->
@@ -51,8 +51,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a kanban board with drag and drop. | 🔴 Hard | `react` `dnd` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20kanban%20board%20with%20drag%20and%20drop) · [Search](https://www.google.com/search?q=Build%20a%20kanban%20board%20with%20drag%20and%20drop) |
-| Build a CSV importer that streams and validates rows. | 🟡 Medium | `streaming` `validation` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) · [Search](https://www.google.com/search?q=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) |
+| Build a kanban board with drag and drop. | 🔴 Hard | `react` `dnd` | [UIR](https://uiround.com/questions/build-a-drag-and-drop-kanban-board?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20kanban%20board%20with%20drag%20and%20drop) · [Search](https://www.google.com/search?q=Build%20a%20kanban%20board%20with%20drag%20and%20drop) |
+| Build a CSV importer that streams and validates rows. | 🟡 Medium | `streaming` `validation` | [UIR](https://uiround.com/questions/parse-and-write-csv-with-quoted-fields-escaped-quotes-and-newlines?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) · [Search](https://www.google.com/search?q=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) |
 
 ## Round 4 · Tech Deep-Dive
 <!-- round: tech_deep_dive -->

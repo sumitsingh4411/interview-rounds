@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
-| Pacific Atlantic water flow. | 🟡 Medium | `dfs` `grid` | [LC](https://leetcode.com/problems/pacific-atlantic-water-flow/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pacific%20Atlantic%20water%20flow) |
-| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
+| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [UIR](https://uiround.com/questions/find-the-lowest-common-ancestor-in-a-bst-and-in-a-plain-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
+| Pacific Atlantic water flow. | 🟡 Medium | `dfs` `grid` | [UIR](https://uiround.com/questions/find-the-cells-that-drain-to-both-oceans-of-a-height-map?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/pacific-atlantic-water-flow/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pacific%20Atlantic%20water%20flow) |
+| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [UIR](https://uiround.com/questions/order-courses-by-their-prerequisites-with-topological-sort-and-detect-a-cycle?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -42,8 +42,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a stopwatch with lap times. | 🟢 Easy | `react` `state` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20stopwatch%20with%20lap%20times) · [Search](https://www.google.com/search?q=Build%20a%20stopwatch%20with%20lap%20times) |
-| Implement an LRU + TTL cache library. | 🔴 Hard | `cache` `ttl` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20an%20LRU%20%2B%20TTL%20cache%20library) · [Search](https://www.google.com/search?q=Implement%20an%20LRU%20%2B%20TTL%20cache%20library) |
+| Build a stopwatch with lap times. | 🟢 Easy | `react` `state` | [UIR](https://uiround.com/questions/build-a-stopwatch-with-laps-that-never-drifts?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20stopwatch%20with%20lap%20times) · [Search](https://www.google.com/search?q=Build%20a%20stopwatch%20with%20lap%20times) |
+| Implement an LRU + TTL cache library. | 🔴 Hard | `cache` `ttl` | [UIR](https://uiround.com/questions/memoize-with-expiry-and-a-maximum-size-shared-across-modules-that-fetch-by-key?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20an%20LRU%20%2B%20TTL%20cache%20library) · [Search](https://www.google.com/search?q=Implement%20an%20LRU%20%2B%20TTL%20cache%20library) |
 
 ## Round 3 · System Design
 <!-- round: system_design -->
@@ -62,7 +62,7 @@ _Deep questions on your core stack and fundamentals._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| localStorage vs sessionStorage vs cookies — when to use each? | 🟢 Easy | `browser` | [GfG](https://www.geeksforgeeks.org/search/?gq=localStorage%20vs%20sessionStorage%20vs%20cookies%20%E2%80%94%20when%20to%20use%20each) · [Search](https://www.google.com/search?q=localStorage%20vs%20sessionStorage%20vs%20cookies%20%E2%80%94%20when%20to%20use%20each) |
+| localStorage vs sessionStorage vs cookies — when to use each? | 🟢 Easy | `browser` | [UIR](https://uiround.com/questions/predict-localstorage-and-sessionstorage-results-object-object-numbers-and-booleans-as-strings-missing-keys-and-json-parse?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=localStorage%20vs%20sessionStorage%20vs%20cookies%20%E2%80%94%20when%20to%20use%20each) · [Search](https://www.google.com/search?q=localStorage%20vs%20sessionStorage%20vs%20cookies%20%E2%80%94%20when%20to%20use%20each) |
 | ACID vs BASE and transaction isolation levels. | 🔴 Hard | `databases` `transactions` | [GfG](https://www.geeksforgeeks.org/search/?gq=ACID%20vs%20BASE%20and%20transaction%20isolation%20levels) · [Search](https://www.google.com/search?q=ACID%20vs%20BASE%20and%20transaction%20isolation%20levels) |
 | Difference between at-least-once and exactly-once delivery. | 🔴 Hard | `messaging` | [GfG](https://www.geeksforgeeks.org/search/?gq=Difference%20between%20at-least-once%20and%20exactly-once%20delivery) · [Search](https://www.google.com/search?q=Difference%20between%20at-least-once%20and%20exactly-once%20delivery) |
 

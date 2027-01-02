@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Valid Parentheses — check balanced brackets. | 🟢 Easy | `stack` `string` | [LC](https://leetcode.com/problems/valid-parentheses/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20Parentheses%20%E2%80%94%20check%20balanced%20brackets) |
-| Subsets. | 🟡 Medium | `backtracking` | [LC](https://leetcode.com/problems/subsets/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subsets) |
-| Construct binary tree from preorder and inorder traversal. | 🟡 Medium | `tree` `recursion` | [LC](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Construct%20binary%20tree%20from%20preorder%20and%20inorder%20traversal) |
+| Valid Parentheses — check balanced brackets. | 🟢 Easy | `stack` `string` | [UIR](https://uiround.com/questions/valid-parentheses-using-a-stack?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/valid-parentheses/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20Parentheses%20%E2%80%94%20check%20balanced%20brackets) |
+| Subsets. | 🟡 Medium | `backtracking` | [UIR](https://uiround.com/questions/generate-every-subset-of-an-array-with-and-without-duplicate-values?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/subsets/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subsets) |
+| Construct binary tree from preorder and inorder traversal. | 🟡 Medium | `tree` `recursion` | [UIR](https://uiround.com/questions/rebuild-a-binary-tree-from-its-preorder-and-inorder-traversals?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Construct%20binary%20tree%20from%20preorder%20and%20inorder%20traversal) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -40,8 +40,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a CSV importer that streams and validates rows. | 🟡 Medium | `streaming` `validation` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) · [Search](https://www.google.com/search?q=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) |
-| Build a mini ORM query builder (select/where/join). | 🔴 Hard | `parsing` `sql` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) · [Search](https://www.google.com/search?q=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) |
+| Build a CSV importer that streams and validates rows. | 🟡 Medium | `streaming` `validation` | [UIR](https://uiround.com/questions/parse-and-write-csv-with-quoted-fields-escaped-quotes-and-newlines?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) · [Search](https://www.google.com/search?q=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) |
+| Build a mini ORM query builder (select/where/join). | 🔴 Hard | `parsing` `sql` | [UIR](https://uiround.com/questions/build-a-mini-orm-with-create-findmany-with-where-operators-update-and-delete?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) · [Search](https://www.google.com/search?q=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -59,7 +59,7 @@ _Deep questions on your core stack and fundamentals._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| What is backpressure and how do you handle it? | 🔴 Hard | `streaming` `reliability` | [GfG](https://www.geeksforgeeks.org/search/?gq=What%20is%20backpressure%20and%20how%20do%20you%20handle%20it) · [Search](https://www.google.com/search?q=What%20is%20backpressure%20and%20how%20do%20you%20handle%20it) |
+| What is backpressure and how do you handle it? | 🔴 Hard | `streaming` `reliability` | [UIR](https://uiround.com/questions/build-an-async-queue-with-high-and-low-watermarks-and-backpressure?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=What%20is%20backpressure%20and%20how%20do%20you%20handle%20it) · [Search](https://www.google.com/search?q=What%20is%20backpressure%20and%20how%20do%20you%20handle%20it) |
 | How do you design a public API for backward compatibility? | 🟡 Medium | `api-design` | [GfG](https://www.geeksforgeeks.org/search/?gq=How%20do%20you%20design%20a%20public%20API%20for%20backward%20compatibility) · [Search](https://www.google.com/search?q=How%20do%20you%20design%20a%20public%20API%20for%20backward%20compatibility) |
 | What is a deadlock and how do you avoid one? | 🔴 Hard | `concurrency` | [GfG](https://www.geeksforgeeks.org/search/?gq=What%20is%20a%20deadlock%20and%20how%20do%20you%20avoid%20one) · [Search](https://www.google.com/search?q=What%20is%20a%20deadlock%20and%20how%20do%20you%20avoid%20one) |
 

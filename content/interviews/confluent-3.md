@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Longest substring without repeating characters. | 🟡 Medium | `sliding-window` `string` | [LC](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20substring%20without%20repeating%20characters) |
-| Same tree. | 🟢 Easy | `tree` | [LC](https://leetcode.com/problems/same-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Same%20tree) |
-| Sort colors. | 🟡 Medium | `two-pointers` `array` | [LC](https://leetcode.com/problems/sort-colors/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sort%20colors) |
+| Longest substring without repeating characters. | 🟡 Medium | `sliding-window` `string` | [UIR](https://uiround.com/questions/find-the-longest-substring-without-repeating-characters?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20substring%20without%20repeating%20characters) |
+| Same tree. | 🟢 Easy | `tree` | [UIR](https://uiround.com/questions/check-whether-two-binary-trees-are-identical-or-mirror-images-and-whether-a-tree-is-symmetric?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/same-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Same%20tree) |
+| Sort colors. | 🟡 Medium | `two-pointers` `array` | [UIR](https://uiround.com/questions/sort-an-array-of-0s-1s-and-2s-in-one-pass-with-a-three-way-partition?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/sort-colors/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sort%20colors) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -43,7 +43,7 @@ _Build a working component or service under time pressure._
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
 | Design and build a URL-shortener service (API + storage). | 🟡 Medium | `api` `hashing` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20and%20build%20a%20URL-shortener%20service%20(API%20%2B%20storage)) · [Search](https://www.google.com/search?q=Design%20and%20build%20a%20URL-shortener%20service%20(API%20%2B%20storage)) |
-| Build a background job runner with priorities. | 🟡 Medium | `queue` `workers` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20background%20job%20runner%20with%20priorities) · [Search](https://www.google.com/search?q=Build%20a%20background%20job%20runner%20with%20priorities) |
+| Build a background job runner with priorities. | 🟡 Medium | `queue` `workers` | [UIR](https://uiround.com/questions/build-a-time-sliced-task-runner-with-priority-lanes-cancellation-and-starvation-protection?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20background%20job%20runner%20with%20priorities) · [Search](https://www.google.com/search?q=Build%20a%20background%20job%20runner%20with%20priorities) |
 
 ## Round 3 · System Design
 <!-- round: system_design -->
@@ -52,7 +52,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a video streaming service like YouTube. | 🔴 Hard | `cdn` `storage` `transcoding` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20video%20streaming%20service%20like%20YouTube) · [Search](https://www.google.com/search?q=Design%20a%20video%20streaming%20service%20like%20YouTube) |
+| Design a video streaming service like YouTube. | 🔴 Hard | `cdn` `storage` `transcoding` | [UIR](https://uiround.com/questions/design-youtube-frontend-video-playback-adaptive-streaming?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20video%20streaming%20service%20like%20YouTube) · [Search](https://www.google.com/search?q=Design%20a%20video%20streaming%20service%20like%20YouTube) |
 | Design a pastebin with expiring links. | 🟡 Medium | `storage` `ttl` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20pastebin%20with%20expiring%20links) · [Search](https://www.google.com/search?q=Design%20a%20pastebin%20with%20expiring%20links) |
 
 ## Round 4 · Tech Deep-Dive

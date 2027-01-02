@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Construct binary tree from preorder and inorder traversal. | 🟡 Medium | `tree` `recursion` | [LC](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Construct%20binary%20tree%20from%20preorder%20and%20inorder%20traversal) |
-| Sliding window maximum. | 🔴 Hard | `deque` `sliding-window` | [LC](https://leetcode.com/problems/sliding-window-maximum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sliding%20window%20maximum) |
-| Sort colors. | 🟡 Medium | `two-pointers` `array` | [LC](https://leetcode.com/problems/sort-colors/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sort%20colors) |
+| Construct binary tree from preorder and inorder traversal. | 🟡 Medium | `tree` `recursion` | [UIR](https://uiround.com/questions/rebuild-a-binary-tree-from-its-preorder-and-inorder-traversals?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Construct%20binary%20tree%20from%20preorder%20and%20inorder%20traversal) |
+| Sliding window maximum. | 🔴 Hard | `deque` `sliding-window` | [UIR](https://uiround.com/questions/find-the-sliding-window-maximum-in-o-n-with-a-monotonic-deque?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/sliding-window-maximum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sliding%20window%20maximum) |
+| Sort colors. | 🟡 Medium | `two-pointers` `array` | [UIR](https://uiround.com/questions/sort-an-array-of-0s-1s-and-2s-in-one-pass-with-a-three-way-partition?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/sort-colors/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sort%20colors) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -40,8 +40,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a tic-tac-toe game with win detection. | 🟢 Easy | `react` `state` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20tic-tac-toe%20game%20with%20win%20detection) · [Search](https://www.google.com/search?q=Build%20a%20tic-tac-toe%20game%20with%20win%20detection) |
-| Build a mini ORM query builder (select/where/join). | 🔴 Hard | `parsing` `sql` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) · [Search](https://www.google.com/search?q=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) |
+| Build a tic-tac-toe game with win detection. | 🟢 Easy | `react` `state` | [UIR](https://uiround.com/questions/build-tic-tac-toe-on-an-n-by-n-board-with-m-in-a-row-to-win?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20tic-tac-toe%20game%20with%20win%20detection) · [Search](https://www.google.com/search?q=Build%20a%20tic-tac-toe%20game%20with%20win%20detection) |
+| Build a mini ORM query builder (select/where/join). | 🔴 Hard | `parsing` `sql` | [UIR](https://uiround.com/questions/build-a-mini-orm-with-create-findmany-with-where-operators-update-and-delete?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) · [Search](https://www.google.com/search?q=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) |
 
 ## Round 3 · System Design
 <!-- round: system_design -->
@@ -50,7 +50,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a micro-frontend architecture. | 🔴 Hard | `frontend` `architecture` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20micro-frontend%20architecture) · [Search](https://www.google.com/search?q=Design%20a%20micro-frontend%20architecture) |
+| Design a micro-frontend architecture. | 🔴 Hard | `frontend` `architecture` | [UIR](https://uiround.com/questions/design-a-micro-frontend-shell-with-independent-deployment?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20micro-frontend%20architecture) · [Search](https://www.google.com/search?q=Design%20a%20micro-frontend%20architecture) |
 | Design a distributed cache. | 🔴 Hard | `cache` `consistency` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20distributed%20cache) · [Search](https://www.google.com/search?q=Design%20a%20distributed%20cache) |
 
 ## Round 4 · Tech Deep-Dive
@@ -60,8 +60,8 @@ _Deep questions on your core stack and fundamentals._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| How do you implement dark mode without a flash? | 🟡 Medium | `css` `ssr` | [GfG](https://www.geeksforgeeks.org/search/?gq=How%20do%20you%20implement%20dark%20mode%20without%20a%20flash) · [Search](https://www.google.com/search?q=How%20do%20you%20implement%20dark%20mode%20without%20a%20flash) |
-| How do circuit breakers and bulkheads improve resilience? | 🟡 Medium | `reliability` | [GfG](https://www.geeksforgeeks.org/search/?gq=How%20do%20circuit%20breakers%20and%20bulkheads%20improve%20resilience) · [Search](https://www.google.com/search?q=How%20do%20circuit%20breakers%20and%20bulkheads%20improve%20resilience) |
+| How do you implement dark mode without a flash? | 🟡 Medium | `css` `ssr` | [UIR](https://uiround.com/questions/add-dark-mode-with-design-tokens-and-no-flash-on-load?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=How%20do%20you%20implement%20dark%20mode%20without%20a%20flash) · [Search](https://www.google.com/search?q=How%20do%20you%20implement%20dark%20mode%20without%20a%20flash) |
+| How do circuit breakers and bulkheads improve resilience? | 🟡 Medium | `reliability` | [UIR](https://uiround.com/questions/implement-a-circuit-breaker-with-closed-open-and-half-open?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=How%20do%20circuit%20breakers%20and%20bulkheads%20improve%20resilience) · [Search](https://www.google.com/search?q=How%20do%20circuit%20breakers%20and%20bulkheads%20improve%20resilience) |
 | ACID vs BASE and transaction isolation levels. | 🔴 Hard | `databases` `transactions` | [GfG](https://www.geeksforgeeks.org/search/?gq=ACID%20vs%20BASE%20and%20transaction%20isolation%20levels) · [Search](https://www.google.com/search?q=ACID%20vs%20BASE%20and%20transaction%20isolation%20levels) |
 
 ## Round 5 · Hiring Manager

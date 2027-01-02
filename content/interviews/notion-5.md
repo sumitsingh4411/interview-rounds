@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Clone a graph. | 🟡 Medium | `graph` `dfs` | [LC](https://leetcode.com/problems/clone-graph/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Clone%20a%20graph) |
-| Product of array except self. | 🟡 Medium | `array` `prefix-sum` | [LC](https://leetcode.com/problems/product-of-array-except-self/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Product%20of%20array%20except%20self) |
-| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
+| Clone a graph. | 🟡 Medium | `graph` `dfs` | [UIR](https://uiround.com/questions/clone-a-graph-and-check-whether-an-undirected-graph-is-a-valid-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/clone-graph/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Clone%20a%20graph) |
+| Product of array except self. | 🟡 Medium | `array` `prefix-sum` | [UIR](https://uiround.com/questions/find-the-product-of-every-element-except-itself-without-division?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/product-of-array-except-self/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Product%20of%20array%20except%20self) |
+| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [UIR](https://uiround.com/questions/find-the-maximum-path-sum-in-a-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,8 +42,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
-| Design a search autocomplete at Google scale. | 🔴 Hard | `trie` `ranking` `cache` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20search%20autocomplete%20at%20Google%20scale) · [Search](https://www.google.com/search?q=Design%20a%20search%20autocomplete%20at%20Google%20scale) |
+| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [UIR](https://uiround.com/questions/design-feature-flags-and-a-b-tests-that-cause-no-flicker-or-layout-shift?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
+| Design a search autocomplete at Google scale. | 🔴 Hard | `trie` `ranking` `cache` | [UIR](https://uiround.com/questions/design-an-autocomplete-system-serving-millions-of-users?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20search%20autocomplete%20at%20Google%20scale) · [Search](https://www.google.com/search?q=Design%20a%20search%20autocomplete%20at%20Google%20scale) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->

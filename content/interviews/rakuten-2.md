@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Reverse a linked list. | 🟢 Easy | `linked-list` | [LC](https://leetcode.com/problems/reverse-linked-list/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20a%20linked%20list) |
-| Kth smallest element in a BST. | 🟡 Medium | `tree` `bst` | [LC](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Kth%20smallest%20element%20in%20a%20BST) |
-| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
+| Reverse a linked list. | 🟢 Easy | `linked-list` | [UIR](https://uiround.com/questions/reverse-a-singly-linked-list-iteratively-and-recursively?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/reverse-linked-list/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20a%20linked%20list) |
+| Kth smallest element in a BST. | 🟡 Medium | `tree` `bst` | [UIR](https://uiround.com/questions/find-the-k-th-smallest-value-and-the-in-order-successor-in-a-bst?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Kth%20smallest%20element%20in%20a%20BST) |
+| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [UIR](https://uiround.com/questions/find-the-maximum-subarray-with-kadane-s-algorithm-and-the-best-time-to-buy-and-sell-a-stock?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -42,8 +42,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a background job runner with priorities. | 🟡 Medium | `queue` `workers` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20background%20job%20runner%20with%20priorities) · [Search](https://www.google.com/search?q=Build%20a%20background%20job%20runner%20with%20priorities) |
-| Build a mini ORM query builder (select/where/join). | 🔴 Hard | `parsing` `sql` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) · [Search](https://www.google.com/search?q=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) |
+| Build a background job runner with priorities. | 🟡 Medium | `queue` `workers` | [UIR](https://uiround.com/questions/build-a-time-sliced-task-runner-with-priority-lanes-cancellation-and-starvation-protection?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20background%20job%20runner%20with%20priorities) · [Search](https://www.google.com/search?q=Build%20a%20background%20job%20runner%20with%20priorities) |
+| Build a mini ORM query builder (select/where/join). | 🔴 Hard | `parsing` `sql` | [UIR](https://uiround.com/questions/build-a-mini-orm-with-create-findmany-with-where-operators-update-and-delete?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) · [Search](https://www.google.com/search?q=Build%20a%20mini%20ORM%20query%20builder%20(select%2Fwhere%2Fjoin)) |
 
 ## Round 3 · System Design
 <!-- round: system_design -->
@@ -52,8 +52,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
-| Design a search autocomplete at Google scale. | 🔴 Hard | `trie` `ranking` `cache` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20search%20autocomplete%20at%20Google%20scale) · [Search](https://www.google.com/search?q=Design%20a%20search%20autocomplete%20at%20Google%20scale) |
+| Design a feature-flag service. | 🟡 Medium | `config` `rollout` | [UIR](https://uiround.com/questions/design-feature-flags-and-a-b-tests-that-cause-no-flicker-or-layout-shift?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20feature-flag%20service) · [Search](https://www.google.com/search?q=Design%20a%20feature-flag%20service) |
+| Design a search autocomplete at Google scale. | 🔴 Hard | `trie` `ranking` `cache` | [UIR](https://uiround.com/questions/design-an-autocomplete-system-serving-millions-of-users?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20search%20autocomplete%20at%20Google%20scale) · [Search](https://www.google.com/search?q=Design%20a%20search%20autocomplete%20at%20Google%20scale) |
 
 ## Round 4 · Tech Deep-Dive
 <!-- round: tech_deep_dive -->

@@ -29,7 +29,7 @@ _Timed online coding / aptitude screen, usually the first filter._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Validate an IP address (IPv4 / IPv6). | 🟡 Medium | `string` `parsing` | [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) · [Search](https://www.google.com/search?q=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) |
+| Validate an IP address (IPv4 / IPv6). | 🟡 Medium | `string` `parsing` | [UIR](https://uiround.com/questions/validate-ipv4-and-ipv6-addresses-without-one-giant-regex?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) · [Search](https://www.google.com/search?q=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) |
 
 ## Round 2 · DSA / Coding
 <!-- round: dsa -->
@@ -38,9 +38,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Rotate array. | 🟡 Medium | `array` | [LC](https://leetcode.com/problems/rotate-array/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Rotate%20array) |
-| Trapping rain water. | 🔴 Hard | `two-pointers` `array` | [LC](https://leetcode.com/problems/trapping-rain-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Trapping%20rain%20water) |
-| Edit distance. | 🔴 Hard | `dp` `string` | [LC](https://leetcode.com/problems/edit-distance/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Edit%20distance) |
+| Rotate array. | 🟡 Medium | `array` | [UIR](https://uiround.com/questions/rotate-an-array-to-the-right-by-k-steps?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/rotate-array/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Rotate%20array) |
+| Trapping rain water. | 🔴 Hard | `two-pointers` `array` | [UIR](https://uiround.com/questions/compute-trapped-rain-water-with-two-pointers?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/trapping-rain-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Trapping%20rain%20water) |
+| Edit distance. | 🔴 Hard | `dp` `string` | [UIR](https://uiround.com/questions/find-the-fewest-edits-between-two-strings-and-their-longest-common-subsequence?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/edit-distance/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Edit%20distance) |
 
 ## Round 3 · Machine Coding
 <!-- round: machine_coding -->
@@ -49,8 +49,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a key-value store with TTL expiry. | 🟡 Medium | `cache` `ttl` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20key-value%20store%20with%20TTL%20expiry) · [Search](https://www.google.com/search?q=Build%20a%20key-value%20store%20with%20TTL%20expiry) |
-| Implement a token-bucket rate limiter as a service. | 🟡 Medium | `rate-limit` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) · [Search](https://www.google.com/search?q=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) |
+| Build a key-value store with TTL expiry. | 🟡 Medium | `cache` `ttl` | [UIR](https://uiround.com/questions/wrap-localstorage-with-per-key-expiry-sliding-renewals-time-left-and-pruning?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20key-value%20store%20with%20TTL%20expiry) · [Search](https://www.google.com/search?q=Build%20a%20key-value%20store%20with%20TTL%20expiry) |
+| Implement a token-bucket rate limiter as a service. | 🟡 Medium | `rate-limit` | [UIR](https://uiround.com/questions/implement-a-token-bucket-api-rate-limiter?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) · [Search](https://www.google.com/search?q=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) |
 
 ## Round 4 · Tech Deep-Dive
 <!-- round: tech_deep_dive -->

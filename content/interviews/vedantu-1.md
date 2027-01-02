@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
-| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
-| Contains duplicate. | 🟢 Easy | `array` `hashmap` | [LC](https://leetcode.com/problems/contains-duplicate/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Contains%20duplicate) |
+| Binary tree maximum path sum. | 🔴 Hard | `tree` `dfs` | [UIR](https://uiround.com/questions/find-the-maximum-path-sum-in-a-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20maximum%20path%20sum) |
+| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [UIR](https://uiround.com/questions/find-the-lowest-common-ancestor-in-a-bst-and-in-a-plain-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
+| Contains duplicate. | 🟢 Easy | `array` `hashmap` | [UIR](https://uiround.com/questions/check-whether-any-value-appears-twice-in-a-list?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/contains-duplicate/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Contains%20duplicate) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,7 +42,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a video-call UI with grid and speaker views. | 🔴 Hard | `frontend` `webrtc` `perf` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20video-call%20UI%20with%20grid%20and%20speaker%20views) · [Search](https://www.google.com/search?q=Design%20a%20video-call%20UI%20with%20grid%20and%20speaker%20views) |
+| Design a video-call UI with grid and speaker views. | 🔴 Hard | `frontend` `webrtc` `perf` | [UIR](https://uiround.com/questions/design-a-video-conferencing-web-app-like-google-meet-or-zoom?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20video-call%20UI%20with%20grid%20and%20speaker%20views) · [Search](https://www.google.com/search?q=Design%20a%20video-call%20UI%20with%20grid%20and%20speaker%20views) |
 | Design a web crawler. | 🔴 Hard | `queues` `dedup` `scale` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20web%20crawler) · [Search](https://www.google.com/search?q=Design%20a%20web%20crawler) |
 
 ## Round 3 · Low-Level Design
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Model the state machine for a checkout flow. | 🟡 Medium | `state-machine` | [GfG](https://www.geeksforgeeks.org/search/?gq=Model%20the%20state%20machine%20for%20a%20checkout%20flow) · [Search](https://www.google.com/search?q=Model%20the%20state%20machine%20for%20a%20checkout%20flow) |
+| Model the state machine for a checkout flow. | 🟡 Medium | `state-machine` | [UIR](https://uiround.com/questions/build-a-multi-step-form-as-a-usereducer-state-machine-with-no-impossible-states?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Model%20the%20state%20machine%20for%20a%20checkout%20flow) · [Search](https://www.google.com/search?q=Model%20the%20state%20machine%20for%20a%20checkout%20flow) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

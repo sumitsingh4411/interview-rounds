@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Same tree. | 🟢 Easy | `tree` | [LC](https://leetcode.com/problems/same-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Same%20tree) |
-| Climbing stairs. | 🟢 Easy | `dp` | [LC](https://leetcode.com/problems/climbing-stairs/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Climbing%20stairs) |
-| Minimum window substring. | 🔴 Hard | `sliding-window` `string` | [LC](https://leetcode.com/problems/minimum-window-substring/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Minimum%20window%20substring) |
+| Same tree. | 🟢 Easy | `tree` | [UIR](https://uiround.com/questions/check-whether-two-binary-trees-are-identical-or-mirror-images-and-whether-a-tree-is-symmetric?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/same-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Same%20tree) |
+| Climbing stairs. | 🟢 Easy | `dp` | [UIR](https://uiround.com/questions/count-the-ways-to-climb-stairs-taking-1-or-2-steps-and-the-cheapest-way-up?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/climbing-stairs/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Climbing%20stairs) |
+| Minimum window substring. | 🔴 Hard | `sliding-window` `string` | [UIR](https://uiround.com/questions/find-the-smallest-window-that-contains-every-character-of-another-string?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/minimum-window-substring/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Minimum%20window%20substring) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,7 +42,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design an image-heavy gallery with lazy loading and a CDN. | 🟡 Medium | `frontend` `perf` `cdn` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) · [Search](https://www.google.com/search?q=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) |
+| Design an image-heavy gallery with lazy loading and a CDN. | 🟡 Medium | `frontend` `perf` `cdn` | [UIR](https://uiround.com/questions/design-instagram-pinterest-explore-infinite-masonry-grid?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) · [Search](https://www.google.com/search?q=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) |
 | Design a URL shortener like TinyURL. | 🟡 Medium | `hashing` `cache` `sharding` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20URL%20shortener%20like%20TinyURL) · [Search](https://www.google.com/search?q=Design%20a%20URL%20shortener%20like%20TinyURL) |
 
 ## Round 3 · Low-Level Design
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a data-fetching cache with invalidation. | 🔴 Hard | `cache` `oop` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20data-fetching%20cache%20with%20invalidation) · [Search](https://www.google.com/search?q=Design%20a%20data-fetching%20cache%20with%20invalidation) |
+| Design a data-fetching cache with invalidation. | 🔴 Hard | `cache` `oop` | [UIR](https://uiround.com/questions/build-a-mini-react-query-queryclient-usequery-prefix-invalidation-and-garbage-collection?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20data-fetching%20cache%20with%20invalidation) · [Search](https://www.google.com/search?q=Design%20a%20data-fetching%20cache%20with%20invalidation) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

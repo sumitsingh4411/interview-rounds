@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
-| Valid anagram. | 🟢 Easy | `string` `hashmap` | [LC](https://leetcode.com/problems/valid-anagram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20anagram) |
-| Subsets. | 🟡 Medium | `backtracking` | [LC](https://leetcode.com/problems/subsets/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subsets) |
+| Lowest common ancestor of a binary tree. | 🟡 Medium | `tree` | [UIR](https://uiround.com/questions/find-the-lowest-common-ancestor-in-a-bst-and-in-a-plain-binary-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Lowest%20common%20ancestor%20of%20a%20binary%20tree) |
+| Valid anagram. | 🟢 Easy | `string` `hashmap` | [UIR](https://uiround.com/questions/check-whether-two-strings-are-anagrams?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/valid-anagram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20anagram) |
+| Subsets. | 🟡 Medium | `backtracking` | [UIR](https://uiround.com/questions/generate-every-subset-of-an-array-with-and-without-duplicate-values?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/subsets/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subsets) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -42,8 +42,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build an in-memory pub/sub with topic subscriptions. | 🟡 Medium | `pub-sub` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20an%20in-memory%20pub%2Fsub%20with%20topic%20subscriptions) · [Search](https://www.google.com/search?q=Build%20an%20in-memory%20pub%2Fsub%20with%20topic%20subscriptions) |
-| Build a REST endpoint with pagination, filtering and sorting. | 🟡 Medium | `api` `pagination` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20REST%20endpoint%20with%20pagination%2C%20filtering%20and%20sorting) · [Search](https://www.google.com/search?q=Build%20a%20REST%20endpoint%20with%20pagination%2C%20filtering%20and%20sorting) |
+| Build an in-memory pub/sub with topic subscriptions. | 🟡 Medium | `pub-sub` | [UIR](https://uiround.com/questions/build-a-pub-sub-bus-with-wildcard-topics-one-word-and-multi-word-matches?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20an%20in-memory%20pub%2Fsub%20with%20topic%20subscriptions) · [Search](https://www.google.com/search?q=Build%20an%20in-memory%20pub%2Fsub%20with%20topic%20subscriptions) |
+| Build a REST endpoint with pagination, filtering and sorting. | 🟡 Medium | `api` `pagination` | [UIR](https://uiround.com/questions/fix-a-buggy-catalog-query-helper-filter-sort-by-several-keys-and-paginate-without-mutating?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20REST%20endpoint%20with%20pagination%2C%20filtering%20and%20sorting) · [Search](https://www.google.com/search?q=Build%20a%20REST%20endpoint%20with%20pagination%2C%20filtering%20and%20sorting) |
 
 ## Round 3 · System Design
 <!-- round: system_design -->
@@ -52,7 +52,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a chat application like WhatsApp. | 🔴 Hard | `websocket` `fanout` `storage` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20chat%20application%20like%20WhatsApp) · [Search](https://www.google.com/search?q=Design%20a%20chat%20application%20like%20WhatsApp) |
+| Design a chat application like WhatsApp. | 🔴 Hard | `websocket` `fanout` `storage` | [UIR](https://uiround.com/questions/design-whatsapp-web-real-time-messaging-ordering-offline?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20chat%20application%20like%20WhatsApp) · [Search](https://www.google.com/search?q=Design%20a%20chat%20application%20like%20WhatsApp) |
 | Design a distributed cache. | 🔴 Hard | `cache` `consistency` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20distributed%20cache) · [Search](https://www.google.com/search?q=Design%20a%20distributed%20cache) |
 
 ## Round 4 · Tech Deep-Dive

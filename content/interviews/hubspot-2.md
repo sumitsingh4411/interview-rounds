@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| House robber. | 🟡 Medium | `dp` | [LC](https://leetcode.com/problems/house-robber/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber) |
-| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
-| Edit distance. | 🔴 Hard | `dp` `string` | [LC](https://leetcode.com/problems/edit-distance/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Edit%20distance) |
+| House robber. | 🟡 Medium | `dp` | [UIR](https://uiround.com/questions/rob-houses-in-a-row-and-in-a-circle-without-taking-two-neighbours?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/house-robber/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber) |
+| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [UIR](https://uiround.com/questions/find-the-longest-run-of-consecutive-integers-in-o-n?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
+| Edit distance. | 🔴 Hard | `dp` `string` | [UIR](https://uiround.com/questions/find-the-fewest-edits-between-two-strings-and-their-longest-common-subsequence?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/edit-distance/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Edit%20distance) |
 
 ## Round 2 · Machine Coding
 <!-- round: machine_coding -->
@@ -40,8 +40,8 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Implement a token-bucket rate limiter as a service. | 🟡 Medium | `rate-limit` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) · [Search](https://www.google.com/search?q=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) |
-| Build a key-value store with TTL expiry. | 🟡 Medium | `cache` `ttl` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20key-value%20store%20with%20TTL%20expiry) · [Search](https://www.google.com/search?q=Build%20a%20key-value%20store%20with%20TTL%20expiry) |
+| Implement a token-bucket rate limiter as a service. | 🟡 Medium | `rate-limit` | [UIR](https://uiround.com/questions/implement-a-token-bucket-api-rate-limiter?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) · [Search](https://www.google.com/search?q=Implement%20a%20token-bucket%20rate%20limiter%20as%20a%20service) |
+| Build a key-value store with TTL expiry. | 🟡 Medium | `cache` `ttl` | [UIR](https://uiround.com/questions/wrap-localstorage-with-per-key-expiry-sliding-renewals-time-left-and-pruning?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20key-value%20store%20with%20TTL%20expiry) · [Search](https://www.google.com/search?q=Build%20a%20key-value%20store%20with%20TTL%20expiry) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->

@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Edit distance. | 🔴 Hard | `dp` `string` | [LC](https://leetcode.com/problems/edit-distance/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Edit%20distance) |
-| Maximum product subarray. | 🟡 Medium | `array` `dp` | [LC](https://leetcode.com/problems/maximum-product-subarray/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Maximum%20product%20subarray) |
-| Kth smallest element in a BST. | 🟡 Medium | `tree` `bst` | [LC](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Kth%20smallest%20element%20in%20a%20BST) |
+| Edit distance. | 🔴 Hard | `dp` `string` | [UIR](https://uiround.com/questions/find-the-fewest-edits-between-two-strings-and-their-longest-common-subsequence?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/edit-distance/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Edit%20distance) |
+| Maximum product subarray. | 🟡 Medium | `array` `dp` | [UIR](https://uiround.com/questions/find-the-maximum-product-of-a-contiguous-subarray?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/maximum-product-subarray/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Maximum%20product%20subarray) |
+| Kth smallest element in a BST. | 🟡 Medium | `tree` `bst` | [UIR](https://uiround.com/questions/find-the-k-th-smallest-value-and-the-in-order-successor-in-a-bst?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Kth%20smallest%20element%20in%20a%20BST) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -40,7 +40,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design an offline-capable web app with sync. | 🔴 Hard | `frontend` `offline` `sync` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20offline-capable%20web%20app%20with%20sync) · [Search](https://www.google.com/search?q=Design%20an%20offline-capable%20web%20app%20with%20sync) |
+| Design an offline-capable web app with sync. | 🔴 Hard | `frontend` `offline` `sync` | [UIR](https://uiround.com/questions/design-an-offline-first-pwa-for-field-agents-offline-forms-a-photo-upload-queue-sync-conflicts-and-storage-limits?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20offline-capable%20web%20app%20with%20sync) · [Search](https://www.google.com/search?q=Design%20an%20offline-capable%20web%20app%20with%20sync) |
 | Design a distributed cache. | 🔴 Hard | `cache` `consistency` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20distributed%20cache) · [Search](https://www.google.com/search?q=Design%20a%20distributed%20cache) |
 
 ## Round 3 · Low-Level Design
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a toast/notification manager API. | 🟡 Medium | `oop` `pub-sub` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20toast%2Fnotification%20manager%20API) · [Search](https://www.google.com/search?q=Design%20a%20toast%2Fnotification%20manager%20API) |
+| Design a toast/notification manager API. | 🟡 Medium | `oop` `pub-sub` | [UIR](https://uiround.com/questions/design-a-toast-notification-system-for-a-design-system-queueing-priorities-accessibility-and-an-imperative-api?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20toast%2Fnotification%20manager%20API) · [Search](https://www.google.com/search?q=Design%20a%20toast%2Fnotification%20manager%20API) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Number of islands in a 2D grid. | 🟡 Medium | `bfs` `dfs` `grid` | [LC](https://leetcode.com/problems/number-of-islands/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Number%20of%20islands%20in%20a%202D%20grid) |
-| Permutations. | 🟡 Medium | `backtracking` | [LC](https://leetcode.com/problems/permutations/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Permutations) |
-| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
+| Number of islands in a 2D grid. | 🟡 Medium | `bfs` `dfs` `grid` | [UIR](https://uiround.com/questions/solve-grid-bfs-problems-count-islands-and-minutes-until-every-orange-rots?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/number-of-islands/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Number%20of%20islands%20in%20a%202D%20grid) |
+| Permutations. | 🟡 Medium | `backtracking` | [UIR](https://uiround.com/questions/generate-every-permutation-of-an-array-with-and-without-duplicate-values?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/permutations/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Permutations) |
+| Course Schedule II. | 🟡 Medium | `graph` `topo-sort` | [UIR](https://uiround.com/questions/order-courses-by-their-prerequisites-with-topological-sort-and-detect-a-cycle?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/course-schedule-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20II) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design an undo/redo stack for an editor. | 🟡 Medium | `oop` `command` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20undo%2Fredo%20stack%20for%20an%20editor) · [Search](https://www.google.com/search?q=Design%20an%20undo%2Fredo%20stack%20for%20an%20editor) |
+| Design an undo/redo stack for an editor. | 🟡 Medium | `oop` `command` | [UIR](https://uiround.com/questions/implement-undo-redo-history-for-a-react-state-editor?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20undo%2Fredo%20stack%20for%20an%20editor) · [Search](https://www.google.com/search?q=Design%20an%20undo%2Fredo%20stack%20for%20an%20editor) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

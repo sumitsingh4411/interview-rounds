@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Find median from data stream. | 🔴 Hard | `heap` `design` | [LC](https://leetcode.com/problems/find-median-from-data-stream/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Find%20median%20from%20data%20stream) |
-| Trapping rain water. | 🔴 Hard | `two-pointers` `array` | [LC](https://leetcode.com/problems/trapping-rain-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Trapping%20rain%20water) |
-| Longest substring without repeating characters. | 🟡 Medium | `sliding-window` `string` | [LC](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20substring%20without%20repeating%20characters) |
+| Find median from data stream. | 🔴 Hard | `heap` `design` | [UIR](https://uiround.com/questions/find-the-running-median-of-a-stream-of-numbers-with-two-heaps?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/find-median-from-data-stream/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Find%20median%20from%20data%20stream) |
+| Trapping rain water. | 🔴 Hard | `two-pointers` `array` | [UIR](https://uiround.com/questions/compute-trapped-rain-water-with-two-pointers?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/trapping-rain-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Trapping%20rain%20water) |
+| Longest substring without repeating characters. | 🟡 Medium | `sliding-window` `string` | [UIR](https://uiround.com/questions/find-the-longest-substring-without-repeating-characters?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20substring%20without%20repeating%20characters) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -43,7 +43,7 @@ _High-level architecture of a large-scale system._
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
 | Design a real-time fraud-detection pipeline. | 🔴 Hard | `streaming` `ml` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20real-time%20fraud-detection%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20real-time%20fraud-detection%20pipeline) |
-| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
+| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [UIR](https://uiround.com/questions/design-frontend-observability-errors-real-user-metrics-source-maps-and-sampling?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design an analytics event-tracking client. | 🟡 Medium | `oop` `observability` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20analytics%20event-tracking%20client) · [Search](https://www.google.com/search?q=Design%20an%20analytics%20event-tracking%20client) |
+| Design an analytics event-tracking client. | 🟡 Medium | `oop` `observability` | [UIR](https://uiround.com/questions/implement-an-analytics-sdk-with-event-batching?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20analytics%20event-tracking%20client) · [Search](https://www.google.com/search?q=Design%20an%20analytics%20event-tracking%20client) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

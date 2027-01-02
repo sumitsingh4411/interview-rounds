@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Trapping rain water. | 🔴 Hard | `two-pointers` `array` | [LC](https://leetcode.com/problems/trapping-rain-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Trapping%20rain%20water) |
-| House robber. | 🟡 Medium | `dp` | [LC](https://leetcode.com/problems/house-robber/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber) |
-| Subtree of another tree. | 🟢 Easy | `tree` `dfs` | [LC](https://leetcode.com/problems/subtree-of-another-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subtree%20of%20another%20tree) |
+| Trapping rain water. | 🔴 Hard | `two-pointers` `array` | [UIR](https://uiround.com/questions/compute-trapped-rain-water-with-two-pointers?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/trapping-rain-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Trapping%20rain%20water) |
+| House robber. | 🟡 Medium | `dp` | [UIR](https://uiround.com/questions/rob-houses-in-a-row-and-in-a-circle-without-taking-two-neighbours?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/house-robber/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber) |
+| Subtree of another tree. | 🟢 Easy | `tree` `dfs` | [UIR](https://uiround.com/questions/check-whether-one-binary-tree-is-a-subtree-of-another?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/subtree-of-another-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subtree%20of%20another%20tree) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -40,7 +40,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a component/design-system architecture for many teams. | 🟡 Medium | `frontend` `design-system` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20component%2Fdesign-system%20architecture%20for%20many%20teams) · [Search](https://www.google.com/search?q=Design%20a%20component%2Fdesign-system%20architecture%20for%20many%20teams) |
+| Design a component/design-system architecture for many teams. | 🟡 Medium | `frontend` `design-system` | [UIR](https://uiround.com/questions/design-a-design-system-used-by-20-teams-tokens-theming-versioning-and-migrations?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20component%2Fdesign-system%20architecture%20for%20many%20teams) · [Search](https://www.google.com/search?q=Design%20a%20component%2Fdesign-system%20architecture%20for%20many%20teams) |
 | Design an append-only, queryable audit-log service. | 🟡 Medium | `storage` `immutability` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20append-only%2C%20queryable%20audit-log%20service) · [Search](https://www.google.com/search?q=Design%20an%20append-only%2C%20queryable%20audit-log%20service) |
 
 ## Round 3 · Low-Level Design

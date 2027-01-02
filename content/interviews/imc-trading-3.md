@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Number of islands in a 2D grid. | 🟡 Medium | `bfs` `dfs` `grid` | [LC](https://leetcode.com/problems/number-of-islands/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Number%20of%20islands%20in%20a%202D%20grid) |
-| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
-| Largest rectangle in histogram. | 🔴 Hard | `stack` `monotonic-stack` | [LC](https://leetcode.com/problems/largest-rectangle-in-histogram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Largest%20rectangle%20in%20histogram) |
+| Number of islands in a 2D grid. | 🟡 Medium | `bfs` `dfs` `grid` | [UIR](https://uiround.com/questions/solve-grid-bfs-problems-count-islands-and-minutes-until-every-orange-rots?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/number-of-islands/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Number%20of%20islands%20in%20a%202D%20grid) |
+| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [UIR](https://uiround.com/questions/find-the-longest-run-of-consecutive-integers-in-o-n?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
+| Largest rectangle in histogram. | 🔴 Hard | `stack` `monotonic-stack` | [UIR](https://uiround.com/questions/find-the-largest-rectangle-under-a-bar-chart-and-the-largest-rectangle-of-1s-in-a-grid?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/largest-rectangle-in-histogram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Largest%20rectangle%20in%20histogram) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,7 +42,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a video streaming service like YouTube. | 🔴 Hard | `cdn` `storage` `transcoding` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20video%20streaming%20service%20like%20YouTube) · [Search](https://www.google.com/search?q=Design%20a%20video%20streaming%20service%20like%20YouTube) |
+| Design a video streaming service like YouTube. | 🔴 Hard | `cdn` `storage` `transcoding` | [UIR](https://uiround.com/questions/design-youtube-frontend-video-playback-adaptive-streaming?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20video%20streaming%20service%20like%20YouTube) · [Search](https://www.google.com/search?q=Design%20a%20video%20streaming%20service%20like%20YouTube) |
 | Design an accessible internationalized form system. | 🟡 Medium | `frontend` `a11y` `i18n` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20accessible%20internationalized%20form%20system) · [Search](https://www.google.com/search?q=Design%20an%20accessible%20internationalized%20form%20system) |
 
 ## Round 3 · Low-Level Design

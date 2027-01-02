@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Search in a rotated sorted array. | 🟡 Medium | `binary-search` | [LC](https://leetcode.com/problems/search-in-rotated-sorted-array/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Search%20in%20a%20rotated%20sorted%20array) |
-| Word search II. | 🔴 Hard | `trie` `backtracking` | [LC](https://leetcode.com/problems/word-search-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20search%20II) |
-| House robber II. | 🟡 Medium | `dp` | [LC](https://leetcode.com/problems/house-robber-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber%20II) |
+| Search in a rotated sorted array. | 🟡 Medium | `binary-search` | [UIR](https://uiround.com/questions/implement-binary-search-and-its-variants-insert-position-first-and-last-match-rotated-arrays?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/search-in-rotated-sorted-array/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Search%20in%20a%20rotated%20sorted%20array) |
+| Word search II. | 🔴 Hard | `trie` `backtracking` | [UIR](https://uiround.com/questions/find-every-dictionary-word-in-a-letter-grid-with-a-trie?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/word-search-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20search%20II) |
+| House robber II. | 🟡 Medium | `dp` | [UIR](https://uiround.com/questions/rob-houses-in-a-row-and-in-a-circle-without-taking-two-neighbours?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/house-robber-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber%20II) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -40,8 +40,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
-| Design a news feed / timeline. | 🔴 Hard | `fanout` `ranking` `cache` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20news%20feed%20%2F%20timeline) · [Search](https://www.google.com/search?q=Design%20a%20news%20feed%20%2F%20timeline) |
+| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [UIR](https://uiround.com/questions/design-frontend-observability-errors-real-user-metrics-source-maps-and-sampling?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
+| Design a news feed / timeline. | 🔴 Hard | `fanout` `ranking` `cache` | [UIR](https://uiround.com/questions/design-a-news-feed-with-infinite-scroll?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20news%20feed%20%2F%20timeline) · [Search](https://www.google.com/search?q=Design%20a%20news%20feed%20%2F%20timeline) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design the component model for a rich text editor. | 🔴 Hard | `oop` `editor` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20the%20component%20model%20for%20a%20rich%20text%20editor) · [Search](https://www.google.com/search?q=Design%20the%20component%20model%20for%20a%20rich%20text%20editor) |
+| Design the component model for a rich text editor. | 🔴 Hard | `oop` `editor` | [UIR](https://uiround.com/questions/design-a-rich-text-editor-component-like-mediums-the-document-model-toolbar-state-paste-handling-and-collaboration-hooks?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20the%20component%20model%20for%20a%20rich%20text%20editor) · [Search](https://www.google.com/search?q=Design%20the%20component%20model%20for%20a%20rich%20text%20editor) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

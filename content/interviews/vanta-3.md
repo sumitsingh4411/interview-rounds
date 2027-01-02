@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Clone a graph. | 🟡 Medium | `graph` `dfs` | [LC](https://leetcode.com/problems/clone-graph/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Clone%20a%20graph) |
-| Merge k sorted lists. | 🔴 Hard | `heap` `linked-list` | [LC](https://leetcode.com/problems/merge-k-sorted-lists/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20k%20sorted%20lists) |
-| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
+| Clone a graph. | 🟡 Medium | `graph` `dfs` | [UIR](https://uiround.com/questions/clone-a-graph-and-check-whether-an-undirected-graph-is-a-valid-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/clone-graph/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Clone%20a%20graph) |
+| Merge k sorted lists. | 🔴 Hard | `heap` `linked-list` | [UIR](https://uiround.com/questions/implement-a-binary-heap-priority-queue-and-merge-k-sorted-lists?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/merge-k-sorted-lists/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20k%20sorted%20lists) |
+| Longest consecutive sequence. | 🟡 Medium | `hashmap` `array` | [UIR](https://uiround.com/questions/find-the-longest-run-of-consecutive-integers-in-o-n?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-consecutive-sequence/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20consecutive%20sequence) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -41,7 +41,7 @@ _High-level architecture of a large-scale system._
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
 | Design a job scheduler / cron service. | 🟡 Medium | `queues` `scheduling` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20job%20scheduler%20%2F%20cron%20service) · [Search](https://www.google.com/search?q=Design%20a%20job%20scheduler%20%2F%20cron%20service) |
-| Design a client-side feature-flag and experiment SDK. | 🟡 Medium | `frontend` `experiments` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) |
+| Design a client-side feature-flag and experiment SDK. | 🟡 Medium | `frontend` `experiments` | [UIR](https://uiround.com/questions/design-feature-flags-and-a-b-tests-that-cause-no-flicker-or-layout-shift?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a keyboard-shortcut registry. | 🟡 Medium | `oop` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20keyboard-shortcut%20registry) · [Search](https://www.google.com/search?q=Design%20a%20keyboard-shortcut%20registry) |
+| Design a keyboard-shortcut registry. | 🟡 Medium | `oop` | [UIR](https://uiround.com/questions/build-a-keyboard-shortcut-manager-sequences-like-g-then-i-scopes-where-a-modal-wins-ignored-text-fields-and-conflict-detection?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20keyboard-shortcut%20registry) · [Search](https://www.google.com/search?q=Design%20a%20keyboard-shortcut%20registry) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

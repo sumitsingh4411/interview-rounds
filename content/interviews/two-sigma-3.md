@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Pow(x, n). | 🟡 Medium | `math` `recursion` | [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
-| Daily temperatures. | 🟡 Medium | `stack` `monotonic-stack` | [LC](https://leetcode.com/problems/daily-temperatures/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Daily%20temperatures) |
-| Implement a trie (prefix tree). | 🟡 Medium | `trie` | [LC](https://leetcode.com/problems/implement-trie-prefix-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20trie%20(prefix%20tree)) |
+| Pow(x, n). | 🟡 Medium | `math` `recursion` | [UIR](https://uiround.com/questions/implement-fast-exponentiation-and-an-integer-square-root-without-math-pow-or-math-sqrt?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
+| Daily temperatures. | 🟡 Medium | `stack` `monotonic-stack` | [UIR](https://uiround.com/questions/find-the-next-greater-element-for-every-item-in-a-list-and-in-a-circular-list?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/daily-temperatures/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Daily%20temperatures) |
+| Implement a trie (prefix tree). | 🟡 Medium | `trie` | [UIR](https://uiround.com/questions/implement-an-autocomplete-search-engine-using-a-trie?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/implement-trie-prefix-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20trie%20(prefix%20tree)) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a rate limiter with multiple strategies. | 🟡 Medium | `oop` `rate-limit` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20rate%20limiter%20with%20multiple%20strategies) · [Search](https://www.google.com/search?q=Design%20a%20rate%20limiter%20with%20multiple%20strategies) |
+| Design a rate limiter with multiple strategies. | 🟡 Medium | `oop` `rate-limit` | [UIR](https://uiround.com/questions/implement-a-sliding-window-rate-limiter?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20rate%20limiter%20with%20multiple%20strategies) · [Search](https://www.google.com/search?q=Design%20a%20rate%20limiter%20with%20multiple%20strategies) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

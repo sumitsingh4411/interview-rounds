@@ -29,7 +29,7 @@ _Timed online coding / aptitude screen, usually the first filter._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Validate an IP address (IPv4 / IPv6). | 🟡 Medium | `string` `parsing` | [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) · [Search](https://www.google.com/search?q=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) |
+| Validate an IP address (IPv4 / IPv6). | 🟡 Medium | `string` `parsing` | [UIR](https://uiround.com/questions/validate-ipv4-and-ipv6-addresses-without-one-giant-regex?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) · [Search](https://www.google.com/search?q=Validate%20an%20IP%20address%20(IPv4%20%2F%20IPv6)) |
 
 ## Round 2 · DSA / Coding
 <!-- round: dsa -->
@@ -38,9 +38,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Reverse a linked list. | 🟢 Easy | `linked-list` | [LC](https://leetcode.com/problems/reverse-linked-list/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20a%20linked%20list) |
-| Diameter of a binary tree. | 🟢 Easy | `tree` `dfs` | [LC](https://leetcode.com/problems/diameter-of-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Diameter%20of%20a%20binary%20tree) |
-| Insert interval. | 🟡 Medium | `intervals` | [LC](https://leetcode.com/problems/insert-interval/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Insert%20interval) |
+| Reverse a linked list. | 🟢 Easy | `linked-list` | [UIR](https://uiround.com/questions/reverse-a-singly-linked-list-iteratively-and-recursively?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/reverse-linked-list/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20a%20linked%20list) |
+| Diameter of a binary tree. | 🟢 Easy | `tree` `dfs` | [UIR](https://uiround.com/questions/find-the-diameter-of-a-binary-tree-and-its-maximum-path-sum?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/diameter-of-binary-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Diameter%20of%20a%20binary%20tree) |
+| Insert interval. | 🟡 Medium | `intervals` | [UIR](https://uiround.com/questions/insert-an-interval-into-a-sorted-list-and-merge-overlaps?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/insert-interval/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Insert%20interval) |
 
 ## Round 3 · Machine Coding
 <!-- round: machine_coding -->
@@ -49,7 +49,7 @@ _Build a working component or service under time pressure._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Build a CSV importer that streams and validates rows. | 🟡 Medium | `streaming` `validation` | [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) · [Search](https://www.google.com/search?q=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) |
+| Build a CSV importer that streams and validates rows. | 🟡 Medium | `streaming` `validation` | [UIR](https://uiround.com/questions/parse-and-write-csv-with-quoted-fields-escaped-quotes-and-newlines?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) · [Search](https://www.google.com/search?q=Build%20a%20CSV%20importer%20that%20streams%20and%20validates%20rows) |
 | Implement a JSON config loader with env overrides. | 🟢 Easy | `config` | [GfG](https://www.geeksforgeeks.org/search/?gq=Implement%20a%20JSON%20config%20loader%20with%20env%20overrides) · [Search](https://www.google.com/search?q=Implement%20a%20JSON%20config%20loader%20with%20env%20overrides) |
 
 ## Round 4 · Tech Deep-Dive

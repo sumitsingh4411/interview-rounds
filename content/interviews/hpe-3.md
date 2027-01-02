@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Validate a binary search tree. | 🟡 Medium | `tree` `dfs` | [LC](https://leetcode.com/problems/validate-binary-search-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20a%20binary%20search%20tree) |
-| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
-| Sort colors. | 🟡 Medium | `two-pointers` `array` | [LC](https://leetcode.com/problems/sort-colors/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sort%20colors) |
+| Validate a binary search tree. | 🟡 Medium | `tree` `dfs` | [UIR](https://uiround.com/questions/validate-a-binary-search-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/validate-binary-search-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20a%20binary%20search%20tree) |
+| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [UIR](https://uiround.com/questions/find-the-fewest-meeting-rooms-needed-for-a-list-of-meetings?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
+| Sort colors. | 🟡 Medium | `two-pointers` `array` | [UIR](https://uiround.com/questions/sort-an-array-of-0s-1s-and-2s-in-one-pass-with-a-three-way-partition?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/sort-colors/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Sort%20colors) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,7 +42,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a Google Docs-style collaborative editor (frontend). | 🔴 Hard | `frontend` `crdt` `realtime` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20Google%20Docs-style%20collaborative%20editor%20(frontend)) · [Search](https://www.google.com/search?q=Design%20a%20Google%20Docs-style%20collaborative%20editor%20(frontend)) |
+| Design a Google Docs-style collaborative editor (frontend). | 🔴 Hard | `frontend` `crdt` `realtime` | [UIR](https://uiround.com/questions/design-google-docs-collaborative-editing-with-crdt-or-ot?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20Google%20Docs-style%20collaborative%20editor%20(frontend)) · [Search](https://www.google.com/search?q=Design%20a%20Google%20Docs-style%20collaborative%20editor%20(frontend)) |
 | Design a web crawler. | 🔴 Hard | `queues` `dedup` `scale` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20web%20crawler) · [Search](https://www.google.com/search?q=Design%20a%20web%20crawler) |
 
 ## Round 3 · Low-Level Design
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a drag-and-drop framework abstraction. | 🔴 Hard | `oop` `dnd` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20drag-and-drop%20framework%20abstraction) · [Search](https://www.google.com/search?q=Design%20a%20drag-and-drop%20framework%20abstraction) |
+| Design a drag-and-drop framework abstraction. | 🔴 Hard | `oop` `dnd` | [UIR](https://uiround.com/questions/design-an-accessible-drag-and-drop-library-for-kanban-boards-pointer-keyboard-and-screen-reader-support?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20drag-and-drop%20framework%20abstraction) · [Search](https://www.google.com/search?q=Design%20a%20drag-and-drop%20framework%20abstraction) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

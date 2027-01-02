@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
-| Word search II. | 🔴 Hard | `trie` `backtracking` | [LC](https://leetcode.com/problems/word-search-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20search%20II) |
-| Median of two sorted arrays. | 🔴 Hard | `binary-search` | [LC](https://leetcode.com/problems/median-of-two-sorted-arrays/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Median%20of%20two%20sorted%20arrays) |
+| Best time to buy and sell stock. | 🟢 Easy | `array` `greedy` | [UIR](https://uiround.com/questions/find-the-maximum-subarray-with-kadane-s-algorithm-and-the-best-time-to-buy-and-sell-a-stock?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Best%20time%20to%20buy%20and%20sell%20stock) |
+| Word search II. | 🔴 Hard | `trie` `backtracking` | [UIR](https://uiround.com/questions/find-every-dictionary-word-in-a-letter-grid-with-a-trie?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/word-search-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20search%20II) |
+| Median of two sorted arrays. | 🔴 Hard | `binary-search` | [UIR](https://uiround.com/questions/find-the-median-of-two-sorted-arrays-in-logarithmic-time?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/median-of-two-sorted-arrays/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Median%20of%20two%20sorted%20arrays) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,8 +42,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a ride-sharing service like Uber. | 🔴 Hard | `geospatial` `matching` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20ride-sharing%20service%20like%20Uber) · [Search](https://www.google.com/search?q=Design%20a%20ride-sharing%20service%20like%20Uber) |
-| Design a chat application like WhatsApp. | 🔴 Hard | `websocket` `fanout` `storage` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20chat%20application%20like%20WhatsApp) · [Search](https://www.google.com/search?q=Design%20a%20chat%20application%20like%20WhatsApp) |
+| Design a ride-sharing service like Uber. | 🔴 Hard | `geospatial` `matching` | [UIR](https://uiround.com/questions/design-a-ride-booking-flow-like-uber-or-ola-pickup-and-drop-selection-fare-estimates-driver-matching-states-and-cancellation?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20ride-sharing%20service%20like%20Uber) · [Search](https://www.google.com/search?q=Design%20a%20ride-sharing%20service%20like%20Uber) |
+| Design a chat application like WhatsApp. | 🔴 Hard | `websocket` `fanout` `storage` | [UIR](https://uiround.com/questions/design-whatsapp-web-real-time-messaging-ordering-offline?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20chat%20application%20like%20WhatsApp) · [Search](https://www.google.com/search?q=Design%20a%20chat%20application%20like%20WhatsApp) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->

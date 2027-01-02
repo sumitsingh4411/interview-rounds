@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
-| Container with most water. | 🟡 Medium | `two-pointers` `array` | [LC](https://leetcode.com/problems/container-with-most-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Container%20with%20most%20water) |
-| Merge intervals. | 🟡 Medium | `intervals` `sorting` | [LC](https://leetcode.com/problems/merge-intervals/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20intervals) |
+| Meeting rooms II — minimum rooms required. | 🟡 Medium | `heap` `intervals` | [UIR](https://uiround.com/questions/find-the-fewest-meeting-rooms-needed-for-a-list-of-meetings?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/meeting-rooms-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Meeting%20rooms%20II%20%E2%80%94%20minimum%20rooms%20required) |
+| Container with most water. | 🟡 Medium | `two-pointers` `array` | [UIR](https://uiround.com/questions/pick-the-two-walls-that-hold-the-most-water?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/container-with-most-water/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Container%20with%20most%20water) |
+| Merge intervals. | 🟡 Medium | `intervals` `sorting` | [UIR](https://uiround.com/questions/insert-an-interval-into-a-sorted-list-and-merge-overlaps?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/merge-intervals/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20intervals) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,7 +42,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a ride-sharing service like Uber. | 🔴 Hard | `geospatial` `matching` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20ride-sharing%20service%20like%20Uber) · [Search](https://www.google.com/search?q=Design%20a%20ride-sharing%20service%20like%20Uber) |
+| Design a ride-sharing service like Uber. | 🔴 Hard | `geospatial` `matching` | [UIR](https://uiround.com/questions/design-a-ride-booking-flow-like-uber-or-ola-pickup-and-drop-selection-fare-estimates-driver-matching-states-and-cancellation?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20ride-sharing%20service%20like%20Uber) · [Search](https://www.google.com/search?q=Design%20a%20ride-sharing%20service%20like%20Uber) |
 | Design an accessible internationalized form system. | 🟡 Medium | `frontend` `a11y` `i18n` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20accessible%20internationalized%20form%20system) · [Search](https://www.google.com/search?q=Design%20an%20accessible%20internationalized%20form%20system) |
 
 ## Round 3 · Low-Level Design
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a design-token theming system. | 🟡 Medium | `design-system` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20design-token%20theming%20system) · [Search](https://www.google.com/search?q=Design%20a%20design-token%20theming%20system) |
+| Design a design-token theming system. | 🟡 Medium | `design-system` | [UIR](https://uiround.com/questions/design-a-design-system-used-by-20-teams-tokens-theming-versioning-and-migrations?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20design-token%20theming%20system) · [Search](https://www.google.com/search?q=Design%20a%20design-token%20theming%20system) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

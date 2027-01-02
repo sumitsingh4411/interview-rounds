@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Word break. | 🟡 Medium | `dp` `string` | [LC](https://leetcode.com/problems/word-break/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20break) |
-| Word search in a grid. | 🟡 Medium | `backtracking` `grid` | [LC](https://leetcode.com/problems/word-search/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20search%20in%20a%20grid) |
-| Valid anagram. | 🟢 Easy | `string` `hashmap` | [LC](https://leetcode.com/problems/valid-anagram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20anagram) |
+| Word break. | 🟡 Medium | `dp` `string` | [UIR](https://uiround.com/questions/check-whether-a-string-splits-into-dictionary-words?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/word-break/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20break) |
+| Word search in a grid. | 🟡 Medium | `backtracking` `grid` | [UIR](https://uiround.com/questions/search-for-a-word-in-a-grid-of-letters-with-backtracking?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/word-search/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20search%20in%20a%20grid) |
+| Valid anagram. | 🟢 Easy | `string` `hashmap` | [UIR](https://uiround.com/questions/check-whether-two-strings-are-anagrams?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/valid-anagram/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Valid%20anagram) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a design-token theming system. | 🟡 Medium | `design-system` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20design-token%20theming%20system) · [Search](https://www.google.com/search?q=Design%20a%20design-token%20theming%20system) |
+| Design a design-token theming system. | 🟡 Medium | `design-system` | [UIR](https://uiround.com/questions/design-a-design-system-used-by-20-teams-tokens-theming-versioning-and-migrations?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20design-token%20theming%20system) · [Search](https://www.google.com/search?q=Design%20a%20design-token%20theming%20system) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

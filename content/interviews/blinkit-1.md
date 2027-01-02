@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Reverse nodes in k-group. | 🔴 Hard | `linked-list` | [LC](https://leetcode.com/problems/reverse-nodes-in-k-group/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20nodes%20in%20k-group) |
-| Climbing stairs. | 🟢 Easy | `dp` | [LC](https://leetcode.com/problems/climbing-stairs/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Climbing%20stairs) |
-| Validate a binary search tree. | 🟡 Medium | `tree` `dfs` | [LC](https://leetcode.com/problems/validate-binary-search-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20a%20binary%20search%20tree) |
+| Reverse nodes in k-group. | 🔴 Hard | `linked-list` | [UIR](https://uiround.com/questions/reverse-a-linked-list-in-groups-of-k-nodes-leaving-a-short-last-group-as-it-is?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/reverse-nodes-in-k-group/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Reverse%20nodes%20in%20k-group) |
+| Climbing stairs. | 🟢 Easy | `dp` | [UIR](https://uiround.com/questions/count-the-ways-to-climb-stairs-taking-1-or-2-steps-and-the-cheapest-way-up?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/climbing-stairs/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Climbing%20stairs) |
+| Validate a binary search tree. | 🟡 Medium | `tree` `dfs` | [UIR](https://uiround.com/questions/validate-a-binary-search-tree?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/validate-binary-search-tree/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Validate%20a%20binary%20search%20tree) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a form-state library with validation rules. | 🟡 Medium | `oop` `api-design` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20form-state%20library%20with%20validation%20rules) · [Search](https://www.google.com/search?q=Design%20a%20form-state%20library%20with%20validation%20rules) |
+| Design a form-state library with validation rules. | 🟡 Medium | `oop` `api-design` | [UIR](https://uiround.com/questions/design-a-form-library-for-a-large-app-validation-async-checks-field-arrays-performance-and-server-errors?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20form-state%20library%20with%20validation%20rules) · [Search](https://www.google.com/search?q=Design%20a%20form-state%20library%20with%20validation%20rules) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

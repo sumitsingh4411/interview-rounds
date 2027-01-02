@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Regular expression matching. | 🔴 Hard | `dp` `string` | [LC](https://leetcode.com/problems/regular-expression-matching/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Regular%20expression%20matching) |
-| Pow(x, n). | 🟡 Medium | `math` `recursion` | [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
-| Binary tree level order traversal. | 🟡 Medium | `tree` `bfs` | [LC](https://leetcode.com/problems/binary-tree-level-order-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20level%20order%20traversal) |
+| Regular expression matching. | 🔴 Hard | `dp` `string` | [UIR](https://uiround.com/questions/match-a-whole-string-against-a-pattern-with-dot-and-star-using-dynamic-programming?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/regular-expression-matching/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Regular%20expression%20matching) |
+| Pow(x, n). | 🟡 Medium | `math` `recursion` | [UIR](https://uiround.com/questions/implement-fast-exponentiation-and-an-integer-square-root-without-math-pow-or-math-sqrt?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
+| Binary tree level order traversal. | 🟡 Medium | `tree` `bfs` | [UIR](https://uiround.com/questions/traverse-a-binary-tree-level-by-level-in-zigzag-order-and-as-seen-from-the-right?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/binary-tree-level-order-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Binary%20tree%20level%20order%20traversal) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,8 +42,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
-| Design an image-heavy gallery with lazy loading and a CDN. | 🟡 Medium | `frontend` `perf` `cdn` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) · [Search](https://www.google.com/search?q=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) |
+| Design a client-side error and telemetry pipeline. | 🟡 Medium | `frontend` `observability` | [UIR](https://uiround.com/questions/design-frontend-observability-errors-real-user-metrics-source-maps-and-sampling?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20error%20and%20telemetry%20pipeline) |
+| Design an image-heavy gallery with lazy loading and a CDN. | 🟡 Medium | `frontend` `perf` `cdn` | [UIR](https://uiround.com/questions/design-instagram-pinterest-explore-infinite-masonry-grid?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) · [Search](https://www.google.com/search?q=Design%20an%20image-heavy%20gallery%20with%20lazy%20loading%20and%20a%20CDN) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a reusable form-validation library API. | 🟡 Medium | `oop` `api-design` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20reusable%20form-validation%20library%20API) · [Search](https://www.google.com/search?q=Design%20a%20reusable%20form-validation%20library%20API) |
+| Design a reusable form-validation library API. | 🟡 Medium | `oop` `api-design` | [UIR](https://uiround.com/questions/design-a-form-library-for-a-large-app-validation-async-checks-field-arrays-performance-and-server-errors?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20reusable%20form-validation%20library%20API) · [Search](https://www.google.com/search?q=Design%20a%20reusable%20form-validation%20library%20API) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

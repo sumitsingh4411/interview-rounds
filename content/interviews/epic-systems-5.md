@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| House robber II. | 🟡 Medium | `dp` | [LC](https://leetcode.com/problems/house-robber-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber%20II) |
-| Construct binary tree from preorder and inorder traversal. | 🟡 Medium | `tree` `recursion` | [LC](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Construct%20binary%20tree%20from%20preorder%20and%20inorder%20traversal) |
-| Word break. | 🟡 Medium | `dp` `string` | [LC](https://leetcode.com/problems/word-break/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20break) |
+| House robber II. | 🟡 Medium | `dp` | [UIR](https://uiround.com/questions/rob-houses-in-a-row-and-in-a-circle-without-taking-two-neighbours?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/house-robber-ii/) · [GfG](https://www.geeksforgeeks.org/search/?gq=House%20robber%20II) |
+| Construct binary tree from preorder and inorder traversal. | 🟡 Medium | `tree` `recursion` | [UIR](https://uiround.com/questions/rebuild-a-binary-tree-from-its-preorder-and-inorder-traversals?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Construct%20binary%20tree%20from%20preorder%20and%20inorder%20traversal) |
+| Word break. | 🟡 Medium | `dp` `string` | [UIR](https://uiround.com/questions/check-whether-a-string-splits-into-dictionary-words?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/word-break/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Word%20break) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -40,7 +40,7 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a chat application like WhatsApp. | 🔴 Hard | `websocket` `fanout` `storage` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20chat%20application%20like%20WhatsApp) · [Search](https://www.google.com/search?q=Design%20a%20chat%20application%20like%20WhatsApp) |
+| Design a chat application like WhatsApp. | 🔴 Hard | `websocket` `fanout` `storage` | [UIR](https://uiround.com/questions/design-whatsapp-web-real-time-messaging-ordering-offline?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20chat%20application%20like%20WhatsApp) · [Search](https://www.google.com/search?q=Design%20a%20chat%20application%20like%20WhatsApp) |
 | Design a content delivery network (CDN). | 🔴 Hard | `cdn` `cache` `edge` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20content%20delivery%20network%20(CDN)) · [Search](https://www.google.com/search?q=Design%20a%20content%20delivery%20network%20(CDN)) |
 
 ## Round 3 · Low-Level Design
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a keyboard-shortcut registry. | 🟡 Medium | `oop` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20keyboard-shortcut%20registry) · [Search](https://www.google.com/search?q=Design%20a%20keyboard-shortcut%20registry) |
+| Design a keyboard-shortcut registry. | 🟡 Medium | `oop` | [UIR](https://uiround.com/questions/build-a-keyboard-shortcut-manager-sequences-like-g-then-i-scopes-where-a-modal-wins-ignored-text-fields-and-conflict-detection?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20keyboard-shortcut%20registry) · [Search](https://www.google.com/search?q=Design%20a%20keyboard-shortcut%20registry) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

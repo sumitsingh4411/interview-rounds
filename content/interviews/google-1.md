@@ -29,9 +29,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Unique paths. | 🟡 Medium | `dp` `grid` | [LC](https://leetcode.com/problems/unique-paths/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Unique%20paths) |
-| Longest substring without repeating characters. | 🟡 Medium | `sliding-window` `string` | [LC](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20substring%20without%20repeating%20characters) |
-| Decode ways. | 🟡 Medium | `dp` `string` | [LC](https://leetcode.com/problems/decode-ways/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Decode%20ways) |
+| Unique paths. | 🟡 Medium | `dp` `grid` | [UIR](https://uiround.com/questions/count-grid-paths-with-obstacles-moving-only-right-and-down?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/unique-paths/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Unique%20paths) |
+| Longest substring without repeating characters. | 🟡 Medium | `sliding-window` `string` | [UIR](https://uiround.com/questions/find-the-longest-substring-without-repeating-characters?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20substring%20without%20repeating%20characters) |
+| Decode ways. | 🟡 Medium | `dp` `string` | [UIR](https://uiround.com/questions/count-the-ways-to-decode-a-digit-string-into-letters?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/decode-ways/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Decode%20ways) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -41,7 +41,7 @@ _High-level architecture of a large-scale system._
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
 | Design an accessible internationalized form system. | 🟡 Medium | `frontend` `a11y` `i18n` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20an%20accessible%20internationalized%20form%20system) · [Search](https://www.google.com/search?q=Design%20an%20accessible%20internationalized%20form%20system) |
-| Design a client-side feature-flag and experiment SDK. | 🟡 Medium | `frontend` `experiments` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) |
+| Design a client-side feature-flag and experiment SDK. | 🟡 Medium | `frontend` `experiments` | [UIR](https://uiround.com/questions/design-feature-flags-and-a-b-tests-that-cause-no-flicker-or-layout-shift?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) · [Search](https://www.google.com/search?q=Design%20a%20client-side%20feature-flag%20and%20experiment%20SDK) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -50,7 +50,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a virtual DOM diffing model. | 🔴 Hard | `oop` `algorithms` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20virtual%20DOM%20diffing%20model) · [Search](https://www.google.com/search?q=Design%20a%20virtual%20DOM%20diffing%20model) |
+| Design a virtual DOM diffing model. | 🔴 Hard | `oop` `algorithms` | [UIR](https://uiround.com/questions/implement-a-minimal-react-like-renderer-with-virtual-dom?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20virtual%20DOM%20diffing%20model) · [Search](https://www.google.com/search?q=Design%20a%20virtual%20DOM%20diffing%20model) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

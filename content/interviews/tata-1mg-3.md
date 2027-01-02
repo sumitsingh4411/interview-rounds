@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Rotate array. | 🟡 Medium | `array` | [LC](https://leetcode.com/problems/rotate-array/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Rotate%20array) |
-| Jump game. | 🟡 Medium | `greedy` `dp` | [LC](https://leetcode.com/problems/jump-game/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Jump%20game) |
-| Subsets. | 🟡 Medium | `backtracking` | [LC](https://leetcode.com/problems/subsets/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subsets) |
+| Rotate array. | 🟡 Medium | `array` | [UIR](https://uiround.com/questions/rotate-an-array-to-the-right-by-k-steps?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/rotate-array/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Rotate%20array) |
+| Jump game. | 🟡 Medium | `greedy` `dp` | [UIR](https://uiround.com/questions/decide-whether-you-can-jump-to-the-end-of-an-array-and-the-fewest-jumps?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/jump-game/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Jump%20game) |
+| Subsets. | 🟡 Medium | `backtracking` | [UIR](https://uiround.com/questions/generate-every-subset-of-an-array-with-and-without-duplicate-values?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/subsets/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Subsets) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a splitwise-style expense sharer. | 🟡 Medium | `oop` `graph` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20splitwise-style%20expense%20sharer) · [Search](https://www.google.com/search?q=Design%20a%20splitwise-style%20expense%20sharer) |
+| Design a splitwise-style expense sharer. | 🟡 Medium | `oop` `graph` | [UIR](https://uiround.com/questions/settle-group-expenses-with-the-fewest-payments-like-splitwise?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20splitwise-style%20expense%20sharer) · [Search](https://www.google.com/search?q=Design%20a%20splitwise-style%20expense%20sharer) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

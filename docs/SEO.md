@@ -39,7 +39,7 @@ which queries you rank for. Nothing else on this list matters until this is done
    hour to propagate.)
 
 **Alternative — HTML-tag verification (no DNS):** the code already supports this.
-Set an environment variable in the Vercel project instead of touching DNS:
+Set a repository variable (Settings > Secrets and variables > Actions > Variables) instead of touching DNS:
 
 ```
 GOOGLE_SITE_VERIFICATION = <the token from the "HTML tag" method>
@@ -79,7 +79,7 @@ Bing (and ChatGPT search, which uses Bing's index) is worth the 5 minutes:
 
 1. Go to <https://www.bing.com/webmasters> → **Import from Google Search Console**
    (one click, pulls the property and sitemap across). Done.
-2. Optional meta-tag verification instead: set `BING_SITE_VERIFICATION` in Vercel
+2. Optional meta-tag verification instead: set the `BING_SITE_VERIFICATION` repository variable
    (wired the same way as Google above).
 
 ---
@@ -91,12 +91,12 @@ levers exist.
 
 | Lever | Where | What it does |
 |---|---|---|
-| **Per-page titles & descriptions** | every `generateMetadata` | Unique, keyword-led, count-rich (e.g. "62 real Stripe interview questions…"). |
+| **Per-page titles & descriptions** | every `generateMetadata` | Unique, keyword-led, count-rich (e.g. "62 commonly asked Stripe interview questions…"). |
 | **Canonical URLs** | every page | Self-referencing `alternates.canonical` — kills duplicate-URL dilution. |
 | **`robots.txt`** | `src/app/robots.ts` | Allows all, points to the sitemap. |
 | **XML sitemap** | `src/app/sitemap.ts` | All companies, interviews, rounds + static pages, with priorities. |
 | **Web app manifest** | `src/app/manifest.ts` | Installable/PWA signals, mobile branding. |
-| **Open Graph image** | `src/app/opengraph-image.tsx` | Branded 1200×630 share card with live totals. |
+| **Open Graph image** | `src/app/og.png/route.tsx` | Branded 1200×630 share card with live totals. |
 | **Site entity graph** | `src/app/layout.tsx` | `WebSite` + `Organization` JSON-LD, with a `SearchAction` (sitelinks search box). |
 | **Breadcrumbs** | all deep pages | `BreadcrumbList` JSON-LD → breadcrumb trail in results. |
 | **Article schema** | interview pages | `Article` about the company, authored/published by the Org (`@id` refs). |
@@ -153,7 +153,7 @@ Once indexing is healthy, this is the whole job:
    stalls well below, that's the signal to invest in unique content, not volume.
 4. After a big content push, **resubmit the sitemap** and request indexing on the
    new hub pages.
-5. **Core Web Vitals** — static + Vercel keeps these green; glance monthly.
+5. **Core Web Vitals** — a static site on GitHub Pages keeps these green; glance monthly.
 
 ### Highest-leverage next investments (in order)
 

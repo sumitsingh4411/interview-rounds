@@ -31,9 +31,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Daily temperatures. | 🟡 Medium | `stack` `monotonic-stack` | [LC](https://leetcode.com/problems/daily-temperatures/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Daily%20temperatures) |
-| Longest palindromic substring. | 🟡 Medium | `string` `dp` | [LC](https://leetcode.com/problems/longest-palindromic-substring/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20palindromic%20substring) |
-| Coin change — fewest coins to make an amount. | 🟡 Medium | `dp` | [LC](https://leetcode.com/problems/coin-change/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Coin%20change%20%E2%80%94%20fewest%20coins%20to%20make%20an%20amount) |
+| Daily temperatures. | 🟡 Medium | `stack` `monotonic-stack` | [UIR](https://uiround.com/questions/find-the-next-greater-element-for-every-item-in-a-list-and-in-a-circular-list?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/daily-temperatures/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Daily%20temperatures) |
+| Longest palindromic substring. | 🟡 Medium | `string` `dp` | [UIR](https://uiround.com/questions/check-palindromes-ignoring-case-and-punctuation-and-find-the-longest-palindromic-substring?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/longest-palindromic-substring/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Longest%20palindromic%20substring) |
+| Coin change — fewest coins to make an amount. | 🟡 Medium | `dp` | [UIR](https://uiround.com/questions/solve-coin-change-with-bottom-up-dp-fewest-coins-number-of-ways-and-why-greedy-fails?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/coin-change/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Coin%20change%20%E2%80%94%20fewest%20coins%20to%20make%20an%20amount) |
 
 ## Round 2 · System Design
 <!-- round: system_design -->
@@ -42,8 +42,8 @@ _High-level architecture of a large-scale system._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a ride-sharing service like Uber. | 🔴 Hard | `geospatial` `matching` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20ride-sharing%20service%20like%20Uber) · [Search](https://www.google.com/search?q=Design%20a%20ride-sharing%20service%20like%20Uber) |
-| Design a large dashboard with many live widgets. | 🔴 Hard | `frontend` `realtime` `perf` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20large%20dashboard%20with%20many%20live%20widgets) · [Search](https://www.google.com/search?q=Design%20a%20large%20dashboard%20with%20many%20live%20widgets) |
+| Design a ride-sharing service like Uber. | 🔴 Hard | `geospatial` `matching` | [UIR](https://uiround.com/questions/design-a-ride-booking-flow-like-uber-or-ola-pickup-and-drop-selection-fare-estimates-driver-matching-states-and-cancellation?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20ride-sharing%20service%20like%20Uber) · [Search](https://www.google.com/search?q=Design%20a%20ride-sharing%20service%20like%20Uber) |
+| Design a large dashboard with many live widgets. | 🔴 Hard | `frontend` `realtime` `perf` | [UIR](https://uiround.com/questions/design-a-customisable-finance-dashboard-user-arranged-widgets-pluggable-market-data-apis-live?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20large%20dashboard%20with%20many%20live%20widgets) · [Search](https://www.google.com/search?q=Design%20a%20large%20dashboard%20with%20many%20live%20widgets) |
 
 ## Round 3 · Low-Level Design
 <!-- round: lld -->
@@ -52,7 +52,7 @@ _Object-oriented / low-level design of a focused module._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Design a rate limiter (classes + interfaces). | 🟡 Medium | `oop` `rate-limit` | [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20rate%20limiter%20(classes%20%2B%20interfaces)) · [Search](https://www.google.com/search?q=Design%20a%20rate%20limiter%20(classes%20%2B%20interfaces)) |
+| Design a rate limiter (classes + interfaces). | 🟡 Medium | `oop` `rate-limit` | [UIR](https://uiround.com/questions/implement-a-token-bucket-api-rate-limiter?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Design%20a%20rate%20limiter%20(classes%20%2B%20interfaces)) · [Search](https://www.google.com/search?q=Design%20a%20rate%20limiter%20(classes%20%2B%20interfaces)) |
 
 ## Round 4 · Hiring Manager
 <!-- round: hiring_manager -->

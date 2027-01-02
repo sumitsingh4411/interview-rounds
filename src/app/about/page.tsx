@@ -61,7 +61,8 @@ export default function AboutPage() {
           </p>
           <p>
             These loops are curated. They are built from questions that are commonly asked for that role and level,
-            and the same well-known question often appears in the loops of many companies. A loop is not one
+            and the same well-known question often appears in the loops of many companies (about 450 different questions
+            across every loop). A loop is not one
             candidate&apos;s report, so it shows no outcome and no year. Pages say this at the top, and every question
             carries a source label.
           </p>

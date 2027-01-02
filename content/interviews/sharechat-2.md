@@ -29,7 +29,7 @@ _Timed online coding / aptitude screen, usually the first filter._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Group items by frequency and return the top K. | 🟡 Medium | `hashmap` `heap` | [GfG](https://www.geeksforgeeks.org/search/?gq=Group%20items%20by%20frequency%20and%20return%20the%20top%20K) · [Search](https://www.google.com/search?q=Group%20items%20by%20frequency%20and%20return%20the%20top%20K) |
+| Group items by frequency and return the top K. | 🟡 Medium | `hashmap` `heap` | [UIR](https://uiround.com/questions/find-the-top-k-frequent-items-and-the-k-th-largest-number-with-quickselect?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [GfG](https://www.geeksforgeeks.org/search/?gq=Group%20items%20by%20frequency%20and%20return%20the%20top%20K) · [Search](https://www.google.com/search?q=Group%20items%20by%20frequency%20and%20return%20the%20top%20K) |
 
 ## Round 2 · DSA / Coding
 <!-- round: dsa -->
@@ -38,9 +38,9 @@ _Data structures & algorithms on a whiteboard or shared editor._
 
 | Question | Difficulty | Tags | Practice |
 | --- | --- | --- | --- |
-| Merge two sorted linked lists. | 🟢 Easy | `linked-list` | [LC](https://leetcode.com/problems/merge-two-sorted-lists/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20two%20sorted%20linked%20lists) |
-| Pow(x, n). | 🟡 Medium | `math` `recursion` | [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
-| Course Schedule — detect a cycle / topological sort. | 🟡 Medium | `graph` `topo-sort` | [LC](https://leetcode.com/problems/course-schedule/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20%E2%80%94%20detect%20a%20cycle%20%2F%20topological%20sort) |
+| Merge two sorted linked lists. | 🟢 Easy | `linked-list` | [UIR](https://uiround.com/questions/check-whether-a-linked-list-reads-the-same-both-ways-and-merge-two-sorted-linked-lists?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/merge-two-sorted-lists/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Merge%20two%20sorted%20linked%20lists) |
+| Pow(x, n). | 🟡 Medium | `math` `recursion` | [UIR](https://uiround.com/questions/implement-fast-exponentiation-and-an-integer-square-root-without-math-pow-or-math-sqrt?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/powx-n/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Pow(x%2C%20n)) |
+| Course Schedule — detect a cycle / topological sort. | 🟡 Medium | `graph` `topo-sort` | [UIR](https://uiround.com/questions/order-courses-by-their-prerequisites-with-topological-sort-and-detect-a-cycle?utm_source=interview-rounds&utm_medium=github&utm_campaign=question) · [LC](https://leetcode.com/problems/course-schedule/) · [GfG](https://www.geeksforgeeks.org/search/?gq=Course%20Schedule%20%E2%80%94%20detect%20a%20cycle%20%2F%20topological%20sort) |
 
 ## Round 3 · Machine Coding
 <!-- round: machine_coding -->

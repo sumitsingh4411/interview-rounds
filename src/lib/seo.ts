@@ -12,7 +12,7 @@ const abs = (path: string) => `${SITE.url}${path}`;
  */
 export const ORG_ID = `${SITE.url}/#organization`;
 export const WEBSITE_ID = `${SITE.url}/#website`;
-const OG_IMAGE = `${SITE.url}/opengraph-image`;
+const OG_IMAGE = `${SITE.url}/og.png`;
 
 /**
  * schema.org BreadcrumbList. Lets search engines render a breadcrumb trail

@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
-// Served at the root of interview-rounds.nextjoblist.com (a subdomain), so no
-// basePath is needed.
+// A static site: `next build` writes every page to out/, and GitHub Pages serves that folder
+// (.github/workflows/pages.yml) at interview-rounds.nextjoblist.com (public/CNAME). No server, so nothing here may
+// read a request: no route handlers that look at headers, no middleware, no image optimisation.
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

@@ -225,7 +225,7 @@ function main() {
     (byCompany.get(slug) ?? []).reduce((n, iv) => n + iv.questionCount, 0);
 
   const TABLE_HEAD = [
-    '| Company | Industry | Qs | Interview experiences |',
+    '| Company | Industry | Qs | Typical loops |',
     '|---|---|---:|---|',
   ];
 
@@ -279,7 +279,7 @@ function main() {
 
   const lines: string[] = [];
   lines.push(
-    `**${companies.length} companies · ${interviews.length} interview experiences · ${questionTotal.toLocaleString('en-US')} questions.**`,
+    `**${companies.length} companies · ${interviews.length} typical loops · ${questionTotal.toLocaleString('en-US')} questions.** The loops are curated: well-known questions appear at many companies, so the list holds about 450 different questions.`,
   );
   lines.push('');
   lines.push(
@@ -303,7 +303,7 @@ function main() {
   // ── Sample questions by round ──────────────────────────────────────────────
   const qLines: string[] = [];
   qLines.push(
-    'Real questions pulled straight from the interviews above, most-reported first. Coding questions link to LeetCode where an exact problem exists.',
+    'Commonly asked questions from the loops above, most common first. Coding questions link to LeetCode where an exact problem exists.',
   );
   qLines.push('');
   qLines.push(

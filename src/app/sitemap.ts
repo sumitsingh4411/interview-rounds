@@ -1,7 +1,10 @@
 import type { MetadataRoute } from 'next';
 import { SITE } from '@/lib/site';
-import { getAllCompanySlugs, getAllInterviewIds } from '@/content/loader';
+import { getAllCompanySlugs, getAllInterviewIds, getInterviewById } from '@/content/loader';
 import { ROUND_ORDER } from '@/lib/constants';
+
+// Written once at build time: the site is static (GitHub Pages).
+export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE.url;
@@ -28,10 +31,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       changeFrequency: 'weekly' as const,
     })),
-    ...getAllInterviewIds().map((id) => ({
-      url: `${base}/interviews/${id}`,
-      priority: 0.6,
-      changeFrequency: 'monthly' as const,
-    })),
+    // Curated loops are noindex for Google (see the interview page), so only individually shared interviews are listed.
+    ...getAllInterviewIds()
+      .filter((id) => getInterviewById(id)?.interview.sourceType !== 'curated')
+      .map((id) => ({
+        url: `${base}/interviews/${id}`,
+        priority: 0.6,
+        changeFrequency: 'monthly' as const,
+      })),
   ];
 }

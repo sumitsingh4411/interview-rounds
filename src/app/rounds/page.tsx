@@ -22,7 +22,7 @@ export function generateMetadata(): Metadata {
       title: 'Interview rounds, explained',
       description: `The 8 rounds every tech loop is built from, with commonly asked questions mapped to each.`,
       type: 'article',
-      images: ['/opengraph-image'],
+      images: ['/og.png'],
     },
   };
 }

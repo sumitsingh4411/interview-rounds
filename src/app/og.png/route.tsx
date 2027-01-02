@@ -2,14 +2,15 @@ import { ImageResponse } from 'next/og';
 import { getTotals } from '@/content/loader';
 import { SITE } from '@/lib/site';
 
-export const alt =
-  'The Loop — commonly asked interview questions from top companies, mapped to every round';
-export const size = { width: 1200, height: 630 };
-export const contentType = 'image/png';
+// /og.png, written once at build time. A real .png file name: GitHub Pages serves a file with no extension (Next's
+// app/opengraph-image) as a download, which social sites do not show.
+export const dynamic = 'force-static';
+
+const size = { width: 1200, height: 630 };
 
 // A branded social-share card, generated at build time. Numbers stay in sync
 // with the content because they come from getTotals().
-export default function OpengraphImage() {
+export function GET() {
   const t = getTotals();
 
   return new ImageResponse(

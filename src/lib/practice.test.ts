@@ -55,6 +55,12 @@ describe('practiceLinks', () => {
     expect(practiceLinks('Climbing stairs.', 'dsa')[0].label).toBe('UIRound');
   });
 
+  it('links a concept question to its UIRound answer page', () => {
+    const tcp = practiceLinks('Difference between TCP and UDP.', 'tech_deep_dive')[0];
+    expect(tcp.label).toBe('UIRound (free)');
+    expect(tcp.href).toMatch(/^https:\/\/uiround\.com\/answers\/tcp-vs-udp-what-is-the-difference\?utm_source=interview-rounds&utm_medium=site&utm_campaign=answer$/);
+  });
+
   it('gives no UIRound link to a question it has no equivalent for', () => {
     for (const title of ['Design an object storage service like S3.', 'What are the JDK, JRE and JVM?', 'Verbal ability: reading comprehension passage.'])
       expect(practiceLinks(title, 'tech_deep_dive').some((l) => l.platform === 'uiround')).toBe(false);

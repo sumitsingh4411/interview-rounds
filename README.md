@@ -1,67 +1,99 @@
 <div align="center">
 
-<img src=".github/banner.png" alt="The Loop — Know every round before you walk in." width="820">
+<img src=".github/banner.png" alt="The Loop: company-wise interview questions, mapped to every interview round" width="820">
 
-# The Loop
+# The Loop: company-wise interview questions, round by round
 
 ### Know every round before you walk in.
 
-Real interview questions from **466 top tech companies** — mapped to the exact **round**, **role** and **level** they show up in.
+Common **coding, system design, machine coding, low-level design and behavioural interview questions**, set out **round by round** for **466 tech companies**, by **role** (frontend, backend, full-stack) and **level** (intern to staff).
 
-[![Live site](https://img.shields.io/badge/live-interview--rounds.nextjoblist.com-6366f1?logo=vercel&logoColor=white)](https://interview-rounds.nextjoblist.com)
-[![Interviews](https://img.shields.io/badge/interviews-2330-8b93ff)](#-browse-every-interview)
+[![Live site](https://img.shields.io/badge/live-interview--rounds.nextjoblist.com-6366f1?logo=github&logoColor=white)](https://interview-rounds.nextjoblist.com)
 [![Companies](https://img.shields.io/badge/companies-466-22d3ee)](#-browse-every-interview)
-[![Questions](https://img.shields.io/badge/questions-25%2C889-a78bfa)](#-browse-every-interview)
-[![No database](https://img.shields.io/badge/database-none-success)](docs/DEVELOPMENT.md)
+[![Typical loops](https://img.shields.io/badge/typical%20loops-2%2C330-8b93ff)](#-browse-every-interview)
+[![Rounds](https://img.shields.io/badge/rounds-8-a78bfa)](#the-8-interview-rounds)
+[![Free](https://img.shields.io/badge/price-free%2C%20no%20sign--up-success)](https://interview-rounds.nextjoblist.com)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-blue.svg)](LICENSE)
 
-<!-- Coffee: opens the Razorpay page in the visitor's currency (src/app/coffee/route.ts, src/lib/coffee.ts). -->
+<!-- Coffee: opens the Razorpay page for the visitor's time zone (src/app/coffee/page.tsx, src/lib/coffee.ts). -->
 <a href="https://interview-rounds.nextjoblist.com/coffee"><img src=".github/coffee-button.svg" alt="Buy me a coffee" height="52"></a>
 
-**[🌐 Live site](https://interview-rounds.nextjoblist.com) • [❓ All questions](https://interview-rounds.nextjoblist.com/questions) • [🏢 Companies](https://interview-rounds.nextjoblist.com/companies) • [🎯 Rounds](https://interview-rounds.nextjoblist.com/rounds/dsa) • [📊 Progress](https://interview-rounds.nextjoblist.com/progress)**
+**[Live site](https://interview-rounds.nextjoblist.com) · [Companies](https://interview-rounds.nextjoblist.com/companies) · [All questions](https://interview-rounds.nextjoblist.com/questions) · [Rounds](https://interview-rounds.nextjoblist.com/rounds) · [Search](https://interview-rounds.nextjoblist.com/search) · [Progress](https://interview-rounds.nextjoblist.com/progress)**
 
 </div>
 
 ---
 
-## Why The Loop?
+## Contents
 
-Most prep tools hand you a giant pile of problems. But a real interview isn't a pile — it's a **sequence of rounds**, and each round tests something completely different. An online assessment is not a system-design panel. A machine-coding round is not a behavioral chat.
-
-**The Loop maps every question to the exact round, role and level it appears in** — so you prepare for what you'll actually face, in the order you'll face it. Free for personal use, no signup.
-
-> Prepping for a **Senior Backend** loop? Open the company, see the real rounds, the questions reported in each, and a practice link for every problem — instead of grinding random questions and hoping.
+- [What is The Loop?](#what-is-the-loop)
+- [Popular companies](#popular-companies)
+- [The 8 interview rounds](#the-8-interview-rounds)
+- [Sample questions by round](#sample-questions-by-round)
+- [What you get](#what-you-get)
+- [Browse every company and loop](#-browse-every-interview)
+- [How to prepare with The Loop](#how-to-prepare-with-the-loop)
+- [FAQ](#faq)
+- [Add your own interview](#add-your-own-interview)
+- [Sourcing and honesty](#sourcing-and-honesty)
 
 ---
 
-## ▶️ Try it live
+## What is The Loop?
 
-| Page | What's there |
+Most interview prep hands you one long list of problems. A real tech interview is a **loop**: a sequence of rounds, and each round tests something different. An online assessment is not a system design panel, and a machine coding round is not a behavioural chat.
+
+The Loop shows, for each company, a **typical interview loop for each role and level**: which rounds to expect, in what order, and common questions for each round. Every coding question links to a place to practise it. It is free, open source and needs no sign-up.
+
+> **Preparing for a Senior Frontend loop, or an SDE 2 loop?** Open a company, pick your role and level, and work through the rounds you can expect, with common questions for each, instead of grinding random problems.
+
+**What the data is:** the loops are **curated**, not copied from candidates' reports. Each one is built from a shared bank of about 450 questions that are common for that role and round, set out in the usual round order for the level. The questions are not specific to the company: the same well-known questions (Two Sum, LRU cache, design a URL shortener) appear at many companies, which is why 2,330 loops hold 25,889 question rows but only about 450 different questions. Shared first-hand experiences are welcome and are labelled `community`; see [Sourcing and honesty](#sourcing-and-honesty).
+
+---
+
+## Popular companies
+
+| Group | Companies |
 |---|---|
-| 🏠 **[Home](https://interview-rounds.nextjoblist.com)** | The pitch + an interactive "round rail" |
-| 🏢 **[Companies](https://interview-rounds.nextjoblist.com/companies)** | All 466 companies, filterable by role & level |
-| ❓ **[All questions](https://interview-rounds.nextjoblist.com/questions)** | Every question in one filterable table — tick off what you solve |
-| 📊 **[Progress](https://interview-rounds.nextjoblist.com/progress)** | Your dashboard: charts by round, difficulty, role & level (saved in your browser) |
-| 🔎 **[Search](https://interview-rounds.nextjoblist.com/search)** | Full-text across all 25,889 questions |
+| **Big Tech** | [Google](https://interview-rounds.nextjoblist.com/companies/google) · [Amazon](https://interview-rounds.nextjoblist.com/companies/amazon) · [Meta](https://interview-rounds.nextjoblist.com/companies/meta) · [Microsoft](https://interview-rounds.nextjoblist.com/companies/microsoft) · [Apple](https://interview-rounds.nextjoblist.com/companies/apple) · [Netflix](https://interview-rounds.nextjoblist.com/companies/netflix) |
+| **Product and fintech** | [Uber](https://interview-rounds.nextjoblist.com/companies/uber) · [Airbnb](https://interview-rounds.nextjoblist.com/companies/airbnb) · [Stripe](https://interview-rounds.nextjoblist.com/companies/stripe) · [Atlassian](https://interview-rounds.nextjoblist.com/companies/atlassian) · [Adobe](https://interview-rounds.nextjoblist.com/companies/adobe) · [Salesforce](https://interview-rounds.nextjoblist.com/companies/salesforce) |
+| **India** | [Flipkart](https://interview-rounds.nextjoblist.com/companies/flipkart) · [Swiggy](https://interview-rounds.nextjoblist.com/companies/swiggy) · [Zomato](https://interview-rounds.nextjoblist.com/companies/zomato) · [Razorpay](https://interview-rounds.nextjoblist.com/companies/razorpay) · [PhonePe](https://interview-rounds.nextjoblist.com/companies/phonepe) · [Paytm](https://interview-rounds.nextjoblist.com/companies/paytm) |
+| **AI** | [OpenAI](https://interview-rounds.nextjoblist.com/companies/openai) · [Anthropic](https://interview-rounds.nextjoblist.com/companies/anthropic) |
+| **IT services** | [TCS](https://interview-rounds.nextjoblist.com/companies/tcs) · [Infosys](https://interview-rounds.nextjoblist.com/companies/infosys) |
 
-*Prefer to stay on GitHub? Every interview is a Markdown file — read them in the [index below](#-browse-every-interview).*
+All 466 companies, grouped by industry, are in the [index below](#-browse-every-interview) and on the [companies page](https://interview-rounds.nextjoblist.com/companies).
 
 ---
 
-## 🎯 How interviews actually work — the 8 rounds
+## Try it live
 
-Every question here is tagged to one of these stages. Knowing which round you're in tells you what "good" looks like.
+| Page | What is there |
+|---|---|
+| **[Home](https://interview-rounds.nextjoblist.com)** | How a loop works, with an interactive round rail |
+| **[Companies](https://interview-rounds.nextjoblist.com/companies)** | All 466 companies, filterable by role and level |
+| **[All questions](https://interview-rounds.nextjoblist.com/questions)** | Every question in one filterable table; tick off what you solve |
+| **[Rounds](https://interview-rounds.nextjoblist.com/rounds)** | The 8 rounds, with the questions and topic banks for each |
+| **[Progress](https://interview-rounds.nextjoblist.com/progress)** | Your dashboard by round, difficulty, role and level, saved in your browser |
+| **[Search](https://interview-rounds.nextjoblist.com/search)** | Full-text search across every question |
 
-| Round | What it tests | What they're looking for |
+*Prefer to stay on GitHub? Every loop is a Markdown file; the [index below](#-browse-every-interview) links them all.*
+
+---
+
+## The 8 interview rounds
+
+Every question is tagged to one of these rounds. Knowing which round you are in tells you what a good answer looks like.
+
+| Round | What it tests | What interviewers look for |
 |---|---|---|
-| 🧪 **Online Assessment** — `oa` | Timed coding / aptitude screen, usually the first filter | Speed + correctness under a clock |
-| 🧩 **DSA / Coding** — `dsa` | Data structures & algorithms | Problem-solving and complexity |
-| 🔧 **Machine Coding** — `machine_coding` | Build a working component or service under time pressure | Clean, working code, fast |
-| 🧱 **Low-Level Design** — `lld` | Object-oriented design of one focused module | Classes, interfaces, patterns |
-| 🌐 **System Design** — `system_design` | High-level architecture of a large-scale system | Trade-offs at scale |
-| 🔬 **Tech Deep-Dive** — `tech_deep_dive` | Deep questions on your core stack & fundamentals | Real depth, not memorization |
-| 👔 **Hiring Manager** — `hiring_manager` | Scope, ownership and role fit | Impact and judgment |
-| 💬 **Behavioral / HR** — `behavioral` | Values, collaboration, past experience (STAR) | Self-awareness and teamwork |
+| 🧪 **[Online assessment](https://interview-rounds.nextjoblist.com/rounds/oa)** (`oa`) | A timed coding or aptitude screen, usually the first filter | Speed and correctness against the clock |
+| 🧩 **[DSA / coding](https://interview-rounds.nextjoblist.com/rounds/dsa)** (`dsa`) | Data structures and algorithms | Problem solving and complexity |
+| 🔧 **[Machine coding](https://interview-rounds.nextjoblist.com/rounds/machine_coding)** (`machine_coding`) | Building a working component or service in a fixed time | Clean, working code, written fast |
+| 🧱 **[Low-level design](https://interview-rounds.nextjoblist.com/rounds/lld)** (`lld`) | Object-oriented design of one focused module | Classes, interfaces and patterns |
+| 🌐 **[System design](https://interview-rounds.nextjoblist.com/rounds/system_design)** (`system_design`) | High-level architecture of a large system | Trade-offs at scale |
+| 🔬 **[Tech deep dive](https://interview-rounds.nextjoblist.com/rounds/tech_deep_dive)** (`tech_deep_dive`) | Your core stack and computer science fundamentals | Real depth, not memorised answers |
+| 👔 **[Hiring manager](https://interview-rounds.nextjoblist.com/rounds/hiring_manager)** (`hiring_manager`) | Scope, ownership and fit for the role | Impact and judgement |
+| 💬 **[Behavioural / HR](https://interview-rounds.nextjoblist.com/rounds/behavioral)** (`behavioral`) | Values, collaboration and past experience (STAR) | Self-awareness and teamwork |
 
 ### A typical loop, by level
 
@@ -69,19 +101,19 @@ Which rounds you get depends on the level. The usual shape:
 
 | Level | Rounds you can expect |
 |---|---|
-| **Intern** | OA → DSA → Tech Deep-Dive → Behavioral |
-| **New Grad / Junior** | OA → DSA → Machine Coding → Tech Deep-Dive → Behavioral |
-| **Mid** | DSA → Machine Coding → LLD → Tech Deep-Dive → Behavioral |
-| **Senior** | DSA → Machine Coding → System Design → Tech Deep-Dive → Hiring Manager → Behavioral |
-| **Staff+** | DSA → System Design → LLD → Hiring Manager → Behavioral |
+| **Intern** | OA → DSA → Tech deep dive → Behavioural |
+| **New grad / junior** | OA → DSA → Machine coding → Tech deep dive → Behavioural |
+| **Mid** | DSA → Machine coding → LLD → Tech deep dive → Behavioural |
+| **Senior** | DSA → Machine coding → System design → Tech deep dive → Hiring manager → Behavioural |
+| **Staff+** | DSA → System design → LLD → Hiring manager → Behavioural |
 
 ---
 
-## 🧠 Sample questions by round
+## Sample questions by round
 
 <!-- QUESTIONS_BY_ROUND:START -->
 
-Real questions pulled straight from the interviews above, most-reported first. Coding questions link to LeetCode where an exact problem exists.
+Commonly asked questions from the loops above, most common first. Coding questions link to LeetCode where an exact problem exists.
 
 **Jump to:** [🧪 Online Assessment](#-online-assessment) · [🧩 DSA / Coding](#-dsa--coding) · [🔧 Machine Coding](#-machine-coding) · [🧱 Low-Level Design](#-low-level-design) · [🌐 System Design](#-system-design) · [🔬 Tech Deep-Dive](#-tech-deep-dive) · [👔 Hiring Manager](#-hiring-manager) · [💬 Behavioral / HR](#-behavioral--hr)
 
@@ -265,26 +297,26 @@ _46 distinct questions in this round — top 15:_
 
 ---
 
-## ✨ What you get
+## What you get
 
-- 🎯 **Mapped to the round** — every question tagged to the exact stage it appears in.
-- 🧑‍💻 **Filtered to you** — frontend, backend or full-stack, from intern to staff.
-- 🔗 **Practice links** — jump straight to LeetCode (API-verified problem slugs) or GeeksforGeeks for each coding question.
-- ✅ **Progress tracking** — tick off what you've solved; a dashboard breaks it down by round, difficulty, role and level. Saved in your browser — no account.
-- 🔎 **Instant search** — full-text over all 25,889 questions.
-- 🏷️ **Honest sourcing** — every question is labelled `curated`, `community`, `github` (MIT-licensed, linked) or `ai` (a *likely* question — never a fabricated experience).
-- 📄 **Just Markdown** — every interview is a file you can read right here. No database, no backend, 2800+ static pages.
+- **Mapped to the round:** every question is tagged to the stage where it comes up.
+- **Filtered to you:** frontend, backend or full-stack, from intern to staff.
+- **A place to practise every coding question:** [LeetCode](https://leetcode.com) (problem slugs checked against its API), [GeeksforGeeks](https://www.geeksforgeeks.org), and for 250 questions a hands-on version with tests on [UIRound](https://uiround.com?utm_source=interview-rounds&utm_medium=github&utm_campaign=readme).
+- **Progress tracking:** tick off what you have solved; the dashboard breaks it down by round, difficulty, role and level. Saved in your browser, no account.
+- **Instant search** over every question.
+- **Honest sourcing:** every question carries its source: `curated`, `community`, `github` (MIT-licensed and linked) or `ai` (a *likely* question, never presented as a real experience).
+- **Just Markdown:** every loop is a file you can read here. No database and no server: the site is 2,2800+ static pages.
 
 ---
 
-## 📖 How to read an interview file
+## How to read an interview file
 
-Each file is one candidate's loop at one company, at one level. The **frontmatter** gives the role, level, outcome and year. The rounds are listed in the order they happened, each with the questions asked, their difficulty and topic tags.
+Each file is one **typical loop** at one company, for one role and level. The **frontmatter** gives the role, level and source. The rounds are listed in order, each with its questions, their difficulty and topic tags, and practice links.
 
-- **Difficulty** is `easy` · `medium` · `hard`.
-- **Source** tells you where a question came from — `curated` (commonly reported), `community` (shared first-hand), `github` (imported from a permissively licensed open-source repo, with a link) or `ai` (a *likely* question, not a verified experience).
+- **Difficulty** is `easy`, `medium` or `hard`.
+- **Source** says where a question came from: `curated` (a common question for this role and round, not specific to the company), `community` (shared first-hand), `github` (imported from a permissively licensed open-source repo, with a link) or `ai` (a *likely* question, not a verified experience).
 
-Each round page also carries a **Topic bank**: extra practice questions imported from MIT-licensed repos. Those are topic questions — never attributed to a company.
+Each round page also has a **topic bank**: extra practice questions imported from MIT-licensed repos. They are topic questions and are never attributed to a company.
 
 ---
 
@@ -292,7 +324,7 @@ Each round page also carries a **Topic bank**: extra practice questions imported
 
 <!-- CONTENT_INDEX:START -->
 
-**466 companies · 2330 interview experiences · 25,889 questions.**
+**466 companies · 2330 typical loops · 25,889 questions.** The loops are curated: well-known questions appear at many companies, so the list holds about 450 different questions.
 
 Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE`** frontend · **`BE`** backend · **`FS`** full-stack.
 
@@ -300,7 +332,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🏢 Big Tech
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Amazon](content/companies/amazon.md)** ⭐ | Big Tech | 51 | [Junior BE](content/interviews/amazon-1.md) · [Junior FE](content/interviews/amazon-4.md) · [Mid BE](content/interviews/amazon-5.md) · [Staff FE](content/interviews/amazon-2.md) · [Staff FS](content/interviews/amazon-3.md) |
 | **[Apple](content/companies/apple.md)** ⭐ | Big Tech | 51 | [Junior BE](content/interviews/apple-2.md) · [Junior FE](content/interviews/apple-5.md) · [Mid FS](content/interviews/apple-1.md) · [Staff FE](content/interviews/apple-3.md) · [Staff FS](content/interviews/apple-4.md) |
@@ -310,7 +342,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🤖 AI
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Abridge](content/companies/abridge.md)** | AI | 51 | [Junior BE](content/interviews/abridge-2.md) · [Junior FE](content/interviews/abridge-5.md) · [Mid FS](content/interviews/abridge-1.md) · [Staff FE](content/interviews/abridge-3.md) · [Staff FS](content/interviews/abridge-4.md) |
 | **[Anthropic](content/companies/anthropic.md)** | AI | 57 | [Junior FE](content/interviews/anthropic-1.md) · [Mid BE](content/interviews/anthropic-2.md) · [Senior FE](content/interviews/anthropic-4.md) · [Senior FS](content/interviews/anthropic-3.md) · [Staff BE](content/interviews/anthropic-5.md) |
@@ -371,7 +403,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 💳 Fintech
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Stripe](content/companies/stripe.md)** ⭐ | Fintech | 51 | [Junior BE](content/interviews/stripe-1.md) · [Junior FE](content/interviews/stripe-4.md) · [Mid BE](content/interviews/stripe-5.md) · [Staff FE](content/interviews/stripe-2.md) · [Staff FS](content/interviews/stripe-3.md) |
 | **[Acko](content/companies/acko.md)** | Fintech | 55 | [Junior BE](content/interviews/acko-4.md) · [Mid FE](content/interviews/acko-2.md) · [Mid FS](content/interviews/acko-3.md) · [Senior BE](content/interviews/acko-1.md) · [Staff FE](content/interviews/acko-5.md) |
@@ -425,7 +457,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 💹 Finance and Trading
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Arcesium](content/companies/arcesium.md)** | Finance | 51 | [Junior BE](content/interviews/arcesium-3.md) · [Mid FE](content/interviews/arcesium-1.md) · [Mid FS](content/interviews/arcesium-2.md) · [Staff FE](content/interviews/arcesium-4.md) · [Staff FS](content/interviews/arcesium-5.md) |
 | **[Axis Bank](content/companies/axis-bank.md)** | Finance | 64 | [Intern BE](content/interviews/axis-bank-2.md) · [Junior FE](content/interviews/axis-bank-3.md) · [Junior FS](content/interviews/axis-bank-1.md) · [Mid BE](content/interviews/axis-bank-5.md) · [Mid FS](content/interviews/axis-bank-4.md) |
@@ -462,7 +494,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🤝 IT Services and Consulting
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Accenture](content/companies/accenture.md)** | IT Services | 59 | [Intern BE](content/interviews/accenture-5.md) · [Intern FS](content/interviews/accenture-1.md) · [Junior BE](content/interviews/accenture-3.md) · [Junior FS](content/interviews/accenture-4.md) · [Senior BE](content/interviews/accenture-2.md) |
 | **[Amdocs](content/companies/amdocs.md)** | IT Services | 59 | [Intern BE](content/interviews/amdocs-5.md) · [Intern FS](content/interviews/amdocs-1.md) · [Junior BE](content/interviews/amdocs-3.md) · [Junior FS](content/interviews/amdocs-4.md) · [Senior BE](content/interviews/amdocs-2.md) |
@@ -506,7 +538,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🧰 Developer Tools
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Cloudflare](content/companies/cloudflare.md)** ⭐ | Infrastructure | 51 | [Junior BE](content/interviews/cloudflare-3.md) · [Mid FE](content/interviews/cloudflare-1.md) · [Mid FS](content/interviews/cloudflare-2.md) · [Staff FE](content/interviews/cloudflare-4.md) · [Staff FS](content/interviews/cloudflare-5.md) |
 | **[Akamai](content/companies/akamai.md)** | Infrastructure | 51 | [Junior BE](content/interviews/akamai-1.md) · [Junior FE](content/interviews/akamai-4.md) · [Mid BE](content/interviews/akamai-5.md) · [Staff FE](content/interviews/akamai-2.md) · [Staff FS](content/interviews/akamai-3.md) |
@@ -559,7 +591,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🛒 Consumer and Marketplace
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Airbnb](content/companies/airbnb.md)** ⭐ | Marketplace | 55 | [Junior BE](content/interviews/airbnb-4.md) · [Mid FE](content/interviews/airbnb-2.md) · [Mid FS](content/interviews/airbnb-3.md) · [Senior BE](content/interviews/airbnb-1.md) · [Staff FE](content/interviews/airbnb-5.md) |
 | **[LinkedIn](content/companies/linkedin.md)** ⭐ | Consumer Internet | 51 | [Junior BE](content/interviews/linkedin-2.md) · [Junior FE](content/interviews/linkedin-5.md) · [Mid FS](content/interviews/linkedin-1.md) · [Staff FE](content/interviews/linkedin-3.md) · [Staff FS](content/interviews/linkedin-4.md) |
@@ -673,7 +705,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 💼 Enterprise and SaaS
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Adobe](content/companies/adobe.md)** | Creative Software | 55 | [Junior FS](content/interviews/adobe-2.md) · [Mid FE](content/interviews/adobe-4.md) · [Mid FS](content/interviews/adobe-5.md) · [Senior BE](content/interviews/adobe-3.md) · [Staff BE](content/interviews/adobe-1.md) |
 | **[Airtable](content/companies/airtable.md)** | Productivity | 55 | [Junior BE](content/interviews/airtable-4.md) · [Mid FE](content/interviews/airtable-2.md) · [Mid FS](content/interviews/airtable-3.md) · [Senior BE](content/interviews/airtable-1.md) · [Staff FE](content/interviews/airtable-5.md) |
@@ -727,7 +759,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 📊 Data and Analytics
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Amplitude](content/companies/amplitude.md)** | Analytics | 57 | [Junior FE](content/interviews/amplitude-1.md) · [Mid BE](content/interviews/amplitude-2.md) · [Senior FE](content/interviews/amplitude-4.md) · [Senior FS](content/interviews/amplitude-3.md) · [Staff BE](content/interviews/amplitude-5.md) |
 | **[dbt Labs](content/companies/dbt-labs.md)** | Data | 57 | [Junior FS](content/interviews/dbt-labs-5.md) · [Mid BE](content/interviews/dbt-labs-1.md) · [Senior FE](content/interviews/dbt-labs-3.md) · [Senior FS](content/interviews/dbt-labs-2.md) · [Staff BE](content/interviews/dbt-labs-4.md) |
@@ -737,7 +769,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🏥 Health Tech
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[athenahealth](content/companies/athenahealth.md)** | Health Tech | 51 | [Junior BE](content/interviews/athenahealth-2.md) · [Junior FE](content/interviews/athenahealth-5.md) · [Mid FS](content/interviews/athenahealth-1.md) · [Staff FE](content/interviews/athenahealth-3.md) · [Staff FS](content/interviews/athenahealth-4.md) |
 | **[Cerner](content/companies/cerner.md)** | Health Tech | 57 | [Junior FE](content/interviews/cerner-1.md) · [Mid BE](content/interviews/cerner-2.md) · [Senior FE](content/interviews/cerner-4.md) · [Senior FS](content/interviews/cerner-3.md) · [Staff BE](content/interviews/cerner-5.md) |
@@ -757,7 +789,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🔐 Security
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[1Password](content/companies/1password.md)** | Security | 57 | [Junior FE](content/interviews/1password-1.md) · [Mid BE](content/interviews/1password-2.md) · [Senior FE](content/interviews/1password-4.md) · [Senior FS](content/interviews/1password-3.md) · [Staff BE](content/interviews/1password-5.md) |
 | **[Check Point](content/companies/check-point.md)** | Security | 57 | [Junior FS](content/interviews/check-point-5.md) · [Mid BE](content/interviews/check-point-1.md) · [Senior FE](content/interviews/check-point-3.md) · [Senior FS](content/interviews/check-point-2.md) · [Staff BE](content/interviews/check-point-4.md) |
@@ -779,7 +811,7 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ### 🚀 Hardware and Frontier
 
-| Company | Industry | Qs | Interview experiences |
+| Company | Industry | Qs | Typical loops |
 |---|---|---:|---|
 | **[Tesla](content/companies/tesla.md)** ⭐ | Automotive | 57 | [Junior FE](content/interviews/tesla-1.md) · [Mid BE](content/interviews/tesla-2.md) · [Senior FE](content/interviews/tesla-4.md) · [Senior FS](content/interviews/tesla-3.md) · [Staff BE](content/interviews/tesla-5.md) |
 | **[AMD](content/companies/amd.md)** | Semiconductors | 57 | [Junior FE](content/interviews/amd-1.md) · [Mid BE](content/interviews/amd-2.md) · [Senior FE](content/interviews/amd-4.md) · [Senior FS](content/interviews/amd-3.md) · [Staff BE](content/interviews/amd-5.md) |
@@ -828,60 +860,81 @@ Every link opens the raw Markdown — no website needed. ⭐ = featured · **`FE
 
 ---
 
-## 📚 How to prepare with The Loop
+## How to prepare with The Loop
 
-1. **Pick your target** — role (FE / BE / FS) and level. Filter [All questions](https://interview-rounds.nextjoblist.com/questions) or open a [company](https://interview-rounds.nextjoblist.com/companies).
-2. **Go round by round** — start with the rounds your level actually gets (see the table above). Don't grind system design for an intern loop.
-3. **Practice, don't just read** — use the LeetCode / GfG link on each coding question.
-4. **Track it** — tick off solved questions and watch your [Progress dashboard](https://interview-rounds.nextjoblist.com/progress) fill in. Cover every round, not only DSA.
-5. **Rehearse the soft rounds too** — Hiring Manager and Behavioral rounds decide as many loops as coding does.
+1. **Pick your target:** role (frontend, backend or full-stack) and level. Filter [all questions](https://interview-rounds.nextjoblist.com/questions) or open a [company](https://interview-rounds.nextjoblist.com/companies).
+2. **Go round by round:** start with the rounds your level actually gets (see the table above). Do not grind system design for an intern loop.
+3. **Practise, do not just read:** use the practice link on each coding question.
+4. **Track it:** tick off solved questions and watch your [progress dashboard](https://interview-rounds.nextjoblist.com/progress) fill in. Cover every round, not only DSA.
+5. **Rehearse the conversation rounds too:** hiring manager and behavioural rounds decide as many loops as coding does.
 
 ---
 
-## ✍️ Add your own interview
+## FAQ
+
+**What rounds are in a Google, Amazon or Meta interview?**
+Most big tech loops for software engineers have an online assessment or phone screen, two to four coding rounds, a system design round from mid level up, and a behavioural round. Amazon weighs its Leadership Principles in every round. The [Google](https://interview-rounds.nextjoblist.com/companies/google), [Amazon](https://interview-rounds.nextjoblist.com/companies/amazon) and [Meta](https://interview-rounds.nextjoblist.com/companies/meta) pages set out a typical loop for each role and level, with common questions for each round.
+
+**Are these real interview experiences?**
+No. The loops are curated: built from common questions for each role and round, set out in a typical round order, and labelled `curated`. They are not individual candidates' reports, and the questions are not specific to the company. First-hand experiences shared through a pull request are labelled `community`.
+
+**Is The Loop free?**
+Yes. It is free to read and use for personal preparation, with no sign-up, under [CC BY-NC 4.0](LICENSE).
+
+**How is this different from LeetCode or a question list?**
+A question list tells you what to practise. The Loop sorts common questions by the round they belong to, for each role and level, and says what each round tests, so you can prepare round by round.
+
+**Does it cover frontend and backend roles?**
+Yes. Every loop is for a frontend, backend or full-stack role, from intern to staff. Frontend loops include machine coding and frontend system design rounds.
+
+**Can I add my own interview?**
+Yes, with one Markdown file and a pull request. See below.
+
+---
+
+## Add your own interview
 
 Sharing an experience takes one file and a pull request:
 
-1. Make sure the company exists in `content/companies/`. If not, add one (copy any existing file).
-2. Create `content/interviews/<company-slug>-<n>.md` — bump `<n>` past the highest existing one for that company.
-3. Set `id` to match the filename and use `source: community`.
-4. Run `npm run readme-index` so the table above picks up your file.
-5. Open a PR.
+1. Make sure the company exists in `content/companies/`. If not, add it (copy any existing file).
+2. Create `content/interviews/<company-slug>-<n>.md`, with `<n>` one past the highest existing number for that company.
+3. Set `id` to match the file name and use `source: community`.
+4. Run `npm run readme-index` so the index above picks up your file.
+5. Open a pull request.
 
-No schema migration, no admin panel — your interview shows up in the index, on the site and in search automatically. See [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) for the details.
+No schema migration and no admin panel: your interview shows up in the index, on the site and in search. See [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) for the details.
 
-> **Please keep it honest.** Only share questions you were actually asked, and never post anything covered by an NDA or any interviewer's personal details.
-
----
-
-## ⚠️ Sourcing & honesty
-
-The Loop is **not affiliated with any company listed here.** Content is either curated from commonly reported questions, imported from permissively licensed (MIT) open-source repos with attribution, or shared by the community — and **every item is labelled with its source**. Questions marked *AI-generated* are *likely* questions, not verified individual experiences. We don't scrape or republish content from sites whose terms forbid it.
+> **Please keep it honest.** Only share questions you were actually asked, and never post anything covered by an NDA or an interviewer's personal details.
 
 ---
 
-## 🛠️ Built with
+## Sourcing and honesty
 
-Next.js 16 · React 19 · Tailwind CSS v4 · TypeScript — **fully static, no database.** All content lives as Markdown in `content/`; the site prerenders 2800+ pages, and search + progress run entirely client-side.
-
-**Running it locally or contributing code? → [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)**
-
-**How the site gets found (Search Console + structured data + the SEO playbook) → [docs/SEO.md](docs/SEO.md)**
+The Loop is **not affiliated with any company listed here.** Content is curated from commonly asked questions, imported from permissively licensed (MIT) open-source repos with attribution, or shared by the community, and **every item is labelled with its source**. Questions marked `ai` are *likely* questions, not verified individual experiences. Nothing is scraped or republished from sites whose terms forbid it.
 
 ---
 
-## 📄 License
+## Built with
 
-**[CC BY-NC 4.0](LICENSE)** © Sumit Singh — free to read, share and adapt **with attribution**, for **non-commercial purposes only**. Full scope and caveats: **[NOTICE.md](NOTICE.md)**.
+Next.js 16 · React 19 · Tailwind CSS v4 · TypeScript. **Fully static, no database:** all content lives as Markdown in `content/`, the site is exported to 2,2800+ static pages and served by GitHub Pages, and search and progress run in the browser.
 
-> **Third-party content:** the topic banks in `content/banks/` are imported from MIT-licensed repositories and **remain under the MIT License** — that licence cannot be revoked here. Their required notices are in **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)**.
+- Running it locally or contributing code: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
+- How the site gets found (Search Console, structured data, the SEO playbook): [docs/SEO.md](docs/SEO.md)
+
+---
+
+## License
+
+**[CC BY-NC 4.0](LICENSE)** © Sumit Singh. Free to read, share and adapt **with attribution**, for **non-commercial purposes only**. Full scope and caveats: **[NOTICE.md](NOTICE.md)**.
+
+> **Third-party content:** the topic banks in `content/banks/` are imported from MIT-licensed repositories and **remain under the MIT License**; that licence cannot be revoked here. Their required notices are in **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)**.
 >
-> Note that individual interview *questions* are short factual prompts and are largely not copyrightable on their own. This licence protects the compilation, the written material and the source code — not the fact that a company asks "Two Sum".
+> Individual interview *questions* are short factual prompts and are largely not copyrightable on their own. This licence protects the compilation, the written material and the source code, not the fact that a company asks "Two Sum".
 
 ---
 
 <div align="center">
 
-Built for anyone about to walk into a loop. ⭐ **Star it** if it helps — and [share your own interview](#️-add-your-own-interview).
+Built for anyone about to walk into a loop. ⭐ **Star the repo** if it helps, and [share your own interview](#add-your-own-interview).
 
 </div>

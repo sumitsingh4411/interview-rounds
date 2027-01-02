@@ -81,9 +81,12 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/interviews/${id}` },
+    // Curated loops reuse one set of well-known questions, so thousands of these pages look alike. Google is pointed at
+    // the company and round pages, which hold the same questions in full; everyone else sees these pages as before.
+    ...(detail.interview.sourceType === 'curated' ? { robots: { index: true, follow: true, googleBot: { index: false, follow: true } } } : {}),
     // `images` is required here: defining openGraph replaces the root's object,
-    // which would otherwise drop the app/opengraph-image.tsx card.
-    openGraph: { title, description, type: 'article', images: ['/opengraph-image'] },
+    // which would otherwise drop the app/og.png/route.tsx card.
+    openGraph: { title, description, type: 'article', images: ['/og.png'] },
   };
 }
 

@@ -47,7 +47,7 @@ export async function generateMetadata({
       description: `${total.toLocaleString()} ${ROUND_LABELS[valid]} questions from top tech companies.`,
       type: 'article',
       // See companies/[slug]: an openGraph override drops the root's image.
-      images: ['/opengraph-image'],
+      images: ['/og.png'],
     },
   };
 }

@@ -24,12 +24,9 @@ import {
 } from '@/lib/constants';
 import type { InterviewWithCounts } from '@/content/types';
 
-/** How many example questions each round shows in "Commonly asked by round". */
-const EXAMPLES_PER_ROUND = 4;
-
 /**
  * A plain summary of a company's loops, from its own questions: the roles covered, the rounds that come up most,
- * and a few example questions per round. It gives readers (and search engines and AI answers, which quote plain
+ * and every question by round. It gives readers (and search engines and AI answers, which quote plain
  * text) the gist without opening every loop.
  */
 function companyOverview(interviews: InterviewWithCounts[]) {
@@ -80,8 +77,8 @@ export async function generateMetadata({
       description: `${questions} ${company.name} interview questions across ${interviews.length} typical loops, mapped to every round.`,
       type: 'article',
       // Defining `openGraph` replaces the root's object outright, which drops
-      // the image injected by app/opengraph-image.tsx. Re-attach it.
-      images: ['/opengraph-image'],
+      // the image injected by app/og.png/route.tsx. Re-attach it.
+      images: ['/og.png'],
     },
   };
 }
@@ -157,9 +154,12 @@ export default async function CompanyPage({ params }: PageProps) {
 
       <UiRoundMock slug={slug} name={company.name} placement="company-mock" className="mt-8 max-w-2xl" />
 
-      <div className="mt-10">
+      <section aria-labelledby="loops-heading" className="mt-10">
+        <h2 id="loops-heading" className="mb-5 font-display text-lg font-semibold text-fg">
+          {company.name} interview loops by role and level
+        </h2>
         <CompanyInterviews interviews={interviews} />
-      </div>
+      </section>
 
       {overview.rounds.length > 0 ? (
         <section aria-labelledby="by-round-heading" className="mt-14 border-t border-line pt-8">
@@ -176,7 +176,7 @@ export default async function CompanyPage({ params }: PageProps) {
                   </span>
                 </h3>
                 <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
-                  {titles.slice(0, EXAMPLES_PER_ROUND).map((title) => (
+                  {titles.map((title) => (
                     <li key={title}>{title}</li>
                   ))}
                 </ul>
@@ -220,7 +220,7 @@ export default async function CompanyPage({ params }: PageProps) {
                       {c.name} interview questions
                     </span>
                     <span className="block font-mono text-xs text-faint">
-                      {c.questionCount} questions · {c.interviewCount} interviews
+                      {c.questionCount} questions · {c.interviewCount} loops
                     </span>
                   </span>
                 </Link>

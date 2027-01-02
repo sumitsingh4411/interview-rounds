@@ -12,3 +12,12 @@ export function coffeePageFor(country: string | null | undefined): string {
   const code = country?.trim().toUpperCase();
   return !code || code === 'IN' ? COFFEE_PAGES.inr : COFFEE_PAGES.usd;
 }
+
+/**
+ * A static site cannot see the visitor's country, so /coffee guesses it from the browser's time zone: India has one,
+ * Asia/Kolkata (Asia/Calcutta in older browsers). No time zone known, the rupee page, as above.
+ */
+export function coffeePageForTimeZone(timeZone: string | null | undefined): string {
+  if (!timeZone) return COFFEE_PAGES.inr;
+  return timeZone === 'Asia/Kolkata' || timeZone === 'Asia/Calcutta' ? COFFEE_PAGES.inr : COFFEE_PAGES.usd;
+}

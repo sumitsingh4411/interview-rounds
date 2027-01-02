@@ -43,7 +43,7 @@ export function practiceLinks(title: string, round: Round): PracticeLink[] {
     links.push({
       label: match.free ? 'UIRound (free)' : 'UIRound',
       short: 'UIR',
-      href: uiRoundUrl('question', `/questions/${match.slug}`),
+      href: match.answer ? uiRoundUrl('answer', `/answers/${match.slug}`) : uiRoundUrl('question', `/questions/${match.slug}`),
       platform: 'uiround',
     });
   }

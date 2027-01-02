@@ -154,7 +154,7 @@ src/
 
 The output is fully static — no server, no database, no environment variables.
 
-- **Vercel:** import the repo, keep the defaults, deploy.
+- **GitHub Pages:** `npm run build` writes a static site to `out/`; `.github/workflows/pages.yml` publishes it on every push to main (Settings > Pages > Source: GitHub Actions, custom domain interview-rounds.nextjoblist.com).
 - **Anywhere else:** `npm run build`, then serve the result. Works on Netlify,
   Cloudflare Pages, GitHub Pages, or any static host.
 

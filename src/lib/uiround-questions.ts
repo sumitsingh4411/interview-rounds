@@ -1,10 +1,11 @@
 /**
- * Question title → the UIRound question that practises the same thing, and whether it is free there.
+ * Question title → the UIRound question that practises the same thing, and whether it is free there. For a concept
+ * question ("Explain TCP vs UDP") the match can be one of UIRound's answer pages instead (`answer: true`, always free).
  *
  * Each pair was chosen by hand: a title without a real equivalent (backend, SQL, Java, aptitude, behavioural) is
  * simply absent, because a link that does not practise the question is worse than no link.
  */
-type Match = { slug: string; free?: true };
+type Match = { slug: string; free?: true; answer?: true };
 
 const MATCHES = new Map<string, Match>(Object.entries<Match>({
   // dsa
@@ -225,6 +226,46 @@ const MATCHES = new Map<string, Match>(Object.entries<Match>({
   'explain prototypal inheritance': { slug: 'predict-prototype-and-class-results-inheritance-shadowing-class-fields-and-super' },
   'how does the oauth 2.0 authorization-code flow work': { slug: 'design-spa-authentication-oauth-pkce-token-storage-refresh-rotation-and-multi-tab-refresh' },
   'what happens when you type a url into a browser': { slug: 'put-the-steps-from-typing-a-url-to-first-paint-in-order-and-mark-what-blocks-rendering', free: true },
+  // added 2 Jan 2027, checked against the UIRound catalogue of 2,736 questions
+  'design a booking/reservation system core': { slug: 'build-an-in-memory-flight-search-and-booking-service-fare-types-seat-lists-and-wallet-checks', free: true },
+  'how do you retry without amplifying load': { slug: 'implement-retry-with-exponential-backoff-and-jitter', free: true },
+  'find minimum in rotated sorted array': { slug: 'find-the-smallest-value-in-a-rotated-sorted-array-and-search-it-even-with-repeated-values' },
+  'explain weakmap/weakset and when to use them': { slug: 'memoize-a-function-by-argument-identity-with-a-tree-of-maps-and-weakmaps' },
+  'edit distance': { slug: 'find-the-fewest-edits-between-two-strings-and-their-longest-common-subsequence' },
+  'how do you prevent and detect n+1 queries': { slug: 'add-field-selection-and-related-record-loading-to-the-mini-orm' },
+  'merge two sorted linked lists': { slug: 'check-whether-a-linked-list-reads-the-same-both-ways-and-merge-two-sorted-linked-lists' },
+  'model the state machine for a checkout flow': { slug: 'build-a-multi-step-form-as-a-usereducer-state-machine-with-no-impossible-states' },
+  'what is indexing in a database and when does it help': { slug: 'build-an-in-memory-table-with-primary-and-secondary-indexes' },
+  'find the sum of digits of a number': { slug: 'subtract-the-sum-of-a-numbers-digits-from-their-product-without-converting-it-to-a-string', free: true },
+  'check whether a number is an armstrong number': { slug: 'check-armstrong-numbers-of-any-length-exactly-and-list-them-in-a-range' },
+  'regular expression matching': { slug: 'match-a-whole-string-against-a-pattern-with-dot-and-star-using-dynamic-programming' },
+  'reverse nodes in k-group': { slug: 'reverse-a-linked-list-in-groups-of-k-nodes-leaving-a-short-last-group-as-it-is' },
+  'build a url health checker with a concurrency limit': { slug: 'implement-maplimit-throttlepromises-with-maximum-n', free: true },
+  'explain connection pooling and why it matters': { slug: 'build-a-resource-pool-acquire-and-release-with-a-maximum-size-a-wait-queue-and-timeouts' },
+  'how do you secure secrets and handle auth tokens': { slug: 'design-spa-authentication-oauth-pkce-token-storage-refresh-rotation-and-multi-tab-refresh' },
+  'contains duplicate': { slug: 'check-whether-any-value-appears-twice-in-a-list' },
+  'largest rectangle in histogram': { slug: 'find-the-largest-rectangle-under-a-bar-chart-and-the-largest-rectangle-of-1s-in-a-grid' },
+  'accessibility: how do you make a custom widget usable': { slug: 'build-a-fully-accessible-component-library-including-modal' },
+  'design a chess game (pieces, moves, board)': { slug: 'highlight-the-legal-moves-of-a-chess-piece' },
+  'same tree': { slug: 'check-whether-two-binary-trees-are-identical-or-mirror-images-and-whether-a-tree-is-symmetric' },
+  'build a key-value store with ttl expiry': { slug: 'wrap-localstorage-with-per-key-expiry-sliding-renewals-time-left-and-pruning' },
+  'design client-side state and data-fetching for a large spa': { slug: 'design-the-state-architecture-of-a-large-app-server-cache-url-global-and-local-state' },
+  'design a client-side error and telemetry pipeline': { slug: 'design-frontend-observability-errors-real-user-metrics-source-maps-and-sampling' },
+  'count pairs with a given sum in an array': { slug: 'count-every-pair-of-values-in-an-array-that-adds-up-to-a-target' },
+  'explain jwt structure and common pitfalls': { slug: 'decode-a-jwt-in-the-browser-without-a-library-base64url-utf-8-claims-exp-and-nbf-with-leeway-and-when-to-refresh' },
+  'reverse a number and check whether it is a palindrome': { slug: 'reverse-the-digits-of-a-32-bit-integer-without-overflow-and-reverse-the-bits-of-a-32-bit-word' },
+  // UIRound answer pages (/answers/<slug>): the full explanation of a concept question, free to read.
+  'difference between css grid and flexbox — when to use each': { slug: 'flexbox-vs-grid-when-to-use-which', free: true, answer: true },
+  'how does https/tls establish a secure connection': { slug: 'how-does-https-work-the-tls-handshake-explained', free: true, answer: true },
+  'explain how dns resolution works end to end': { slug: 'how-does-dns-resolution-work', free: true, answer: true },
+  'difference between a process and a thread': { slug: 'process-vs-thread-how-do-browsers-use-them', free: true, answer: true },
+  'difference between tcp and udp': { slug: 'tcp-vs-udp-what-is-the-difference', free: true, answer: true },
+  'explain the time complexity of common sorting algorithms': { slug: 'time-and-space-complexity-of-sorting-algorithms', free: true, answer: true },
+  'idempotency in apis — why and how': { slug: 'what-is-an-idempotency-key-and-why-should-a-frontend-send-one', free: true, answer: true },
+  'build a rest endpoint with pagination, filtering and sorting': { slug: 'fix-a-buggy-catalog-query-helper-filter-sort-by-several-keys-and-paginate-without-mutating' },
+  'explain exception handling with try, catch and finally': { slug: 'predict-javascript-error-types-and-what-try-catch-finally-returns' },
+  'explain how you handle concurrency / race conditions': { slug: 'how-do-you-fix-race-conditions-in-react-useeffect-data-fetching', free: true, answer: true },
+  'trade-offs of grpc vs rest vs graphql': { slug: 'grpc-vs-rest-which-should-a-frontend-use', free: true, answer: true },
 }));
 
 const normalize = (title: string) =>
